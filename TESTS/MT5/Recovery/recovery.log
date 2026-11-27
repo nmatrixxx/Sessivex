@@ -1,0 +1,312 @@
+CS	0	22:29:11.918	Startup	MetaTester 5 build 6230, 25 Sep 2026
+CS	0	22:29:11.919	Startup	Windows 10 build 19045, 4 x Intel Core i5-7300HQ  @ 2.50GHz, AVX2, 0 / 7 Gb memory, 286 / 389 Gb disk, UAC, GMT+2
+CS	0	22:29:11.920	Server	MetaTester 5 started on 127.0.0.1:3000
+CS	0	22:29:11.921	Startup	cloud network mode is off
+CS	0	22:29:11.922	Startup	initialization finished
+CS	0	22:29:12.252	127.0.0.1	login (build 6230)
+CS	0	22:29:12.265	Network	44096 bytes of account info loaded
+CS	0	22:29:12.265	Network	1478 bytes of tester parameters loaded
+CS	0	22:29:12.265	Network	15556 bytes of input parameters loaded
+CS	0	22:29:12.283	Network	87074 bytes of symbols list loaded (9406 symbols)
+CS	0	22:29:12.283	Tester	expert file added: Experts\ReversalTime\Reversal_Recovery_Check.ex5. 64086 bytes loaded
+CS	0	22:29:12.293	Tester	initial deposit 1000.00 USD, leverage 1:100
+CS	0	22:29:12.293	Tester	successfully initialized
+CS	0	22:29:12.293	Network	129 Kb of total initialization data received
+CS	0	22:29:12.293	Tester	Intel Core i5-7300HQ  @ 2.50GHz, 8075 MB
+CS	0	22:29:12.300	Symbols	USTEC: symbol to be synchronized
+CS	0	22:29:12.301	Symbols	USTEC: symbol synchronized, 3720 bytes of symbol info received
+CS	0	22:29:12.344	History	USTEC: load 13 Kb of history data to synchronize in 0:00:00.033
+CS	0	22:29:12.344	History	USTEC: history synchronized from 2025.01.02 to 2026.11.12
+CS	0	22:29:12.344	Ticks	USTEC: ticks synchronization started
+CS	0	22:29:12.522	Ticks	USTEC: load 8.52 Mb of tick data to synchronize in 0:00:00.187
+CS	0	22:29:12.522	Ticks	USTEC: history ticks synchronized from 2026.07.06 to 2026.11.12
+CS	0	22:29:12.665	History	USTEC,M1: history cache allocated for 661941 bars and contains 648569 bars from 2025.01.02 01:00 to 2026.10.30 23:59
+CS	0	22:29:12.665	History	USTEC,M1: history begins from 2025.01.02 01:00
+CS	0	22:29:12.694	Tester	USTEC,M1 (ICMarketsSC-MT5-2): generating based on real ticks
+CS	0	22:29:12.694	Tester	USTEC,M1: testing of Experts\ReversalTime\Reversal_Recovery_Check.ex5 from 2026.11.02 00:00 to 2026.11.13 00:00 started with inputs:
+CS	0	22:29:12.694	Tester	  01 Entry and exit=
+CS	0	22:29:12.694	Tester	  EntryHour=22
+CS	0	22:29:12.694	Tester	  EntryMinute=49
+CS	0	22:29:12.694	Tester	  EntrySecond=0
+CS	0	22:29:12.694	Tester	  HoldSeconds=720
+CS	0	22:29:12.694	Tester	  ReferenceMode=0
+CS	0	22:29:12.694	Tester	  MaxEntryDelaySeconds=900
+CS	0	22:29:12.694	Tester	  MaxReferenceDelaySeconds=300
+CS	0	22:29:12.694	Tester	  02 Volume=
+CS	0	22:29:12.694	Tester	  VolumeMode=0
+CS	0	22:29:12.694	Tester	  FixedLots=0.10
+CS	0	22:29:12.694	Tester	  LotsPer1000Balance=1.0
+CS	0	22:29:12.694	Tester	  03 Broker historical timezone=
+CS	0	22:29:12.694	Tester	  BrokerDSTRule=1
+CS	0	22:29:12.694	Tester	  BrokerUTCOffsetWinter=2
+CS	0	22:29:12.694	Tester	  BrokerUTCOffsetSummer=3
+CS	0	22:29:12.694	Tester	  04 Execution=
+CS	0	22:29:12.694	Tester	  DeviationPoints=30
+CS	0	22:29:12.694	Tester	  CloseRetrySeconds=5
+CS	0	22:29:12.694	Tester	  05 Trading weekdays=
+CS	0	22:29:12.694	Tester	  TradeMonday=true
+CS	0	22:29:12.694	Tester	  TradeTuesday=true
+CS	0	22:29:12.694	Tester	  TradeWednesday=true
+CS	0	22:29:12.694	Tester	  TradeThursday=true
+CS	0	22:29:12.694	Tester	  TradeFriday=true
+CS	0	22:29:12.694	Tester	  TradeSaturday=false
+CS	0	22:29:12.694	Tester	  TradeSunday=false
+CS	0	22:29:12.694	Tester	  06 Trade identification=
+CS	0	22:29:12.694	Tester	  TradeComment=ReversalEA
+CS	0	22:29:12.694	Tester	  MagicNumber=231150
+CS	0	22:29:12.703	Reversal_Recovery_Check (USTEC,M1)	2026.11.02 00:00:00   Reversal EA 2.0 ready symbol=USTEC entry=22:49:00 hold=720 mode=BROKER_SESSION_OPEN brokerDST=BROKER_DST_US UTCwinter=2 UTCsummer=3
+CS	0	22:29:12.703	Reversal_Recovery_Check (USTEC,M1)	2026.11.02 00:00:00   No SL/TP. One submission per day, no entry retry.
+CS	0	22:29:13.019	Ticks	USTEC : real ticks begin from 2026.07.06 00:00:00
+CS	0	22:29:13.175	Reversal_Recovery_Check (USTEC,M1)	2026.11.02 22:49:00   SIGNAL symbol=USTEC mode=BROKER_SESSION_OPEN reference_time=2026.11.02 01:00:00 reference=28506.30 Bid=28056.30 side=BUY lots=0.10000000 scheduled=2026.11.02 22:49:00 quote=2026.11.02 22:49:00
+CS	0	22:29:13.175	Reversal_Recovery_Check (USTEC,M1)	2026.11.02 22:49:00   VOLUME balance=1000.00 currency=USD lots_per_1000=1.00000000 step=0.10000000 lots=0.10000000
+CS	0	22:29:13.175	Reversal_Recovery_Check (USTEC,M1)	2026.11.02 22:49:00   VOLUME_MODE mode=FIXED_LOTS fixed_lots=0.10000000
+CS	0	22:29:13.175	Reversal_Recovery_Check (USTEC,M1)	2026.11.02 22:49:00   FAULT ENTRY_REQUEST case=1 attempt=1 time=1793659740000
+CS	0	22:29:13.176	Trade	2026.11.02 22:49:00   market buy 0.1 USTEC (28056.30 / 28057.20)
+CS	0	22:29:13.176	Trades	2026.11.02 22:49:00   deal #2 buy 0.1 USTEC at 28057.20 done (based on order #2)
+CS	0	22:29:13.176	Trade	2026.11.02 22:49:00   deal performed [#2 buy 0.1 USTEC at 28057.20]
+CS	0	22:29:13.176	Trade	2026.11.02 22:49:00   order performed buy 0.1 at 28057.20 [#2 buy 0.1 USTEC at 28057.20]
+CS	0	22:29:13.176	Reversal_Recovery_Check (USTEC,M1)	2026.11.02 22:49:00   CTrade::OrderSend: market buy 0.10 USTEC [done at 28057.20]
+CS	0	22:29:13.176	Reversal_Recovery_Check (USTEC,M1)	2026.11.02 22:49:00   ENTRY_RESULT sent=1 retcode=10009 done at 28057.20 order=2 deal=2
+CS	0	22:29:13.176	Reversal_Recovery_Check (USTEC,M1)	2026.11.02 22:49:00   FILL deal=2 position=2 entry=0 time_msc=1793659740037 price=28057.20 volume=0.10000000
+CS	0	22:29:13.177	Reversal_Recovery_Check (USTEC,M1)	2026.11.02 22:50:01   Reversal EA 2.0 ready symbol=USTEC entry=22:49:00 hold=720 mode=BROKER_SESSION_OPEN brokerDST=BROKER_DST_US UTCwinter=2 UTCsummer=3
+CS	0	22:29:13.177	Reversal_Recovery_Check (USTEC,M1)	2026.11.02 22:50:01   No SL/TP. One submission per day, no entry retry.
+CS	0	22:29:13.177	Reversal_Recovery_Check (USTEC,M1)	2026.11.02 22:50:01   FAULT RESTART case=1 result=0 positions=1 now=1793659801000 erase_intent=0
+CS	0	22:29:13.177	Reversal_Recovery_Check (USTEC,M1)	2026.11.02 22:50:01   SKIP symbol=USTEC scheduled=2026.11.02 22:49:00 reason=durable daily order intent already exists
+CS	0	22:29:13.180	Reversal_Recovery_Check (USTEC,M1)	2026.11.02 23:01:01   FAULT CLOSE_REQUEST case=1 attempt=1 time=1793660461000
+CS	0	22:29:13.180	Trade	2026.11.02 23:01:01   market sell 0.1 USTEC, close #2 (28013.60 / 28014.60)
+CS	0	22:29:13.180	Trades	2026.11.02 23:01:01   deal #3 sell 0.1 USTEC at 28013.60 done (based on order #3)
+CS	0	22:29:13.180	Trade	2026.11.02 23:01:01   deal performed [#3 sell 0.1 USTEC at 28013.60]
+CS	0	22:29:13.180	Trade	2026.11.02 23:01:01   order performed sell 0.1 at 28013.60 [#3 sell 0.1 USTEC at 28013.60]
+CS	0	22:29:13.180	Reversal_Recovery_Check (USTEC,M1)	2026.11.02 23:01:01   CTrade::OrderSend: market sell 0.10 position #2 USTEC [done at 28013.60]
+CS	0	22:29:13.180	Reversal_Recovery_Check (USTEC,M1)	2026.11.02 23:01:01   CLOSE ticket=2 first_fill=2026.11.02 22:49:00 due=2026.11.02 23:01:01 attempt=2026.11.02 23:01:01 delay_seconds=0 sent=1 retcode=10009 done at 28013.60
+CS	0	22:29:13.180	Reversal_Recovery_Check (USTEC,M1)	2026.11.02 23:01:01   FILL deal=3 position=2 entry=1 time_msc=1793660461000 price=28013.60 volume=0.10000000
+CS	0	22:29:13.180	Reversal_Recovery_Check (USTEC,M1)	2026.11.02 23:01:01   FAULT EXIT case=1 elapsed_msc=720963 entry_msc=1793659740037 exit_msc=1793660461000
+CS	0	22:29:13.258	Reversal_Recovery_Check (USTEC,M1)	2026.11.03 22:49:00   SIGNAL symbol=USTEC mode=BROKER_SESSION_OPEN reference_time=2026.11.03 01:00:00 reference=28071.80 Bid=28203.40 side=SELL lots=0.10000000 scheduled=2026.11.03 22:49:00 quote=2026.11.03 22:49:00
+CS	0	22:29:13.258	Reversal_Recovery_Check (USTEC,M1)	2026.11.03 22:49:00   VOLUME balance=995.64 currency=USD lots_per_1000=1.00000000 step=0.10000000 lots=0.10000000
+CS	0	22:29:13.258	Reversal_Recovery_Check (USTEC,M1)	2026.11.03 22:49:00   VOLUME_MODE mode=FIXED_LOTS fixed_lots=0.10000000
+CS	0	22:29:13.258	Reversal_Recovery_Check (USTEC,M1)	2026.11.03 22:49:00   FAULT ENTRY_REQUEST case=2 attempt=1 time=1793746140000
+CS	0	22:29:13.258	Trade	2026.11.03 22:49:00   market sell 0.1 USTEC (28203.40 / 28204.30)
+CS	0	22:29:13.258	Trades	2026.11.03 22:49:00   deal #4 sell 0.1 USTEC at 28203.40 done (based on order #4)
+CS	0	22:29:13.258	Trade	2026.11.03 22:49:00   deal performed [#4 sell 0.1 USTEC at 28203.40]
+CS	0	22:29:13.258	Trade	2026.11.03 22:49:00   order performed sell 0.1 at 28203.40 [#4 sell 0.1 USTEC at 28203.40]
+CS	0	22:29:13.258	Reversal_Recovery_Check (USTEC,M1)	2026.11.03 22:49:00   CTrade::OrderSend: market sell 0.10 USTEC [done at 28203.40]
+CS	0	22:29:13.258	Reversal_Recovery_Check (USTEC,M1)	2026.11.03 22:49:00   ENTRY_RESULT sent=1 retcode=10009 done at 28203.40 order=4 deal=4
+CS	0	22:29:13.258	Reversal_Recovery_Check (USTEC,M1)	2026.11.03 22:49:00   FILL deal=4 position=4 entry=0 time_msc=1793746140124 price=28203.40 volume=0.10000000
+CS	0	22:29:13.260	Reversal_Recovery_Check (USTEC,M1)	2026.11.03 22:59:01   FAULT STOP case=2 now=1793746741000
+CS	0	22:29:13.261	Reversal_Recovery_Check (USTEC,M1)	2026.11.03 23:02:01   Reversal EA 2.0 ready symbol=USTEC entry=22:49:00 hold=720 mode=BROKER_SESSION_OPEN brokerDST=BROKER_DST_US UTCwinter=2 UTCsummer=3
+CS	0	22:29:13.261	Reversal_Recovery_Check (USTEC,M1)	2026.11.03 23:02:01   No SL/TP. One submission per day, no entry retry.
+CS	0	22:29:13.261	Reversal_Recovery_Check (USTEC,M1)	2026.11.03 23:02:01   FAULT RESTART case=2 result=0 positions=1 now=1793746921000 erase_intent=0
+CS	0	22:29:13.261	Reversal_Recovery_Check (USTEC,M1)	2026.11.03 23:02:01   FAULT CLOSE_REQUEST case=2 attempt=1 time=1793746921000
+CS	0	22:29:13.261	Trade	2026.11.03 23:02:01   market buy 0.1 USTEC, close #4 (28173.60 / 28174.60)
+CS	0	22:29:13.261	Trades	2026.11.03 23:02:01   deal #5 buy 0.1 USTEC at 28174.60 done (based on order #5)
+CS	0	22:29:13.261	Trade	2026.11.03 23:02:01   deal performed [#5 buy 0.1 USTEC at 28174.60]
+CS	0	22:29:13.261	Trade	2026.11.03 23:02:01   order performed buy 0.1 at 28174.60 [#5 buy 0.1 USTEC at 28174.60]
+CS	0	22:29:13.261	Reversal_Recovery_Check (USTEC,M1)	2026.11.03 23:02:01   CTrade::OrderSend: market buy 0.10 position #4 USTEC [done at 28174.60]
+CS	0	22:29:13.261	Reversal_Recovery_Check (USTEC,M1)	2026.11.03 23:02:01   CLOSE ticket=4 first_fill=2026.11.03 22:49:00 due=2026.11.03 23:01:01 attempt=2026.11.03 23:02:01 delay_seconds=60 sent=1 retcode=10009 done at 28174.60
+CS	0	22:29:13.261	Reversal_Recovery_Check (USTEC,M1)	2026.11.03 23:02:01   SKIP symbol=USTEC scheduled=2026.11.03 22:49:00 reason=durable daily order intent already exists
+CS	0	22:29:13.261	Reversal_Recovery_Check (USTEC,M1)	2026.11.03 23:02:01   FILL deal=5 position=4 entry=1 time_msc=1793746921321 price=28174.60 volume=0.10000000
+CS	0	22:29:13.261	Reversal_Recovery_Check (USTEC,M1)	2026.11.03 23:02:01   FAULT EXIT case=2 elapsed_msc=781197 entry_msc=1793746140124 exit_msc=1793746921321
+CS	0	22:29:13.374	Reversal_Recovery_Check (USTEC,M1)	2026.11.04 22:49:00   SIGNAL symbol=USTEC mode=BROKER_SESSION_OPEN reference_time=2026.11.04 01:00:00 reference=28315.10 Bid=28456.30 side=SELL lots=0.10000000 scheduled=2026.11.04 22:49:00 quote=2026.11.04 22:49:00
+CS	0	22:29:13.374	Reversal_Recovery_Check (USTEC,M1)	2026.11.04 22:49:00   VOLUME balance=998.52 currency=USD lots_per_1000=1.00000000 step=0.10000000 lots=0.10000000
+CS	0	22:29:13.374	Reversal_Recovery_Check (USTEC,M1)	2026.11.04 22:49:00   VOLUME_MODE mode=FIXED_LOTS fixed_lots=0.10000000
+CS	0	22:29:13.374	Reversal_Recovery_Check (USTEC,M1)	2026.11.04 22:49:00   FAULT ENTRY_REQUEST case=3 attempt=1 time=1793832540000
+CS	0	22:29:13.374	Trade	2026.11.04 22:49:00   market sell 0.1 USTEC (28456.30 / 28457.20)
+CS	0	22:29:13.374	Trades	2026.11.04 22:49:00   deal #6 sell 0.1 USTEC at 28456.30 done (based on order #6)
+CS	0	22:29:13.374	Trade	2026.11.04 22:49:00   deal performed [#6 sell 0.1 USTEC at 28456.30]
+CS	0	22:29:13.374	Trade	2026.11.04 22:49:00   order performed sell 0.1 at 28456.30 [#6 sell 0.1 USTEC at 28456.30]
+CS	0	22:29:13.374	Reversal_Recovery_Check (USTEC,M1)	2026.11.04 22:49:00   CTrade::OrderSend: market sell 0.10 USTEC [done at 28456.30]
+CS	0	22:29:13.374	Reversal_Recovery_Check (USTEC,M1)	2026.11.04 22:49:00   ENTRY_RESULT sent=1 retcode=10009 done at 28456.30 order=6 deal=6
+CS	0	22:29:13.374	Reversal_Recovery_Check (USTEC,M1)	2026.11.04 22:49:00   FILL deal=6 position=6 entry=0 time_msc=1793832540222 price=28456.30 volume=0.10000000
+CS	0	22:29:13.377	Reversal_Recovery_Check (USTEC,M1)	2026.11.04 23:01:01   FAULT CLOSE_REQUEST case=3 attempt=1 time=1793833261000
+CS	2	22:29:13.377	Trades	2026.11.04 23:01:01   failed market buy 0.05 USTEC, close #6 sell 0.1 USTEC 28456.30 [Invalid volume]
+CS	0	22:29:13.377	Reversal_Recovery_Check (USTEC,M1)	2026.11.04 23:01:01   CTrade::OrderSend: market buy 0.05 position #6 USTEC [invalid volume]
+CS	0	22:29:13.377	Reversal_Recovery_Check (USTEC,M1)	2026.11.04 23:01:01   FAULT NATIVE_REJECT case=3 sent=0 retcode=10014 position=6
+CS	0	22:29:13.377	Reversal_Recovery_Check (USTEC,M1)	2026.11.04 23:01:01   CLOSE ticket=6 first_fill=2026.11.04 22:49:00 due=2026.11.04 23:01:01 attempt=2026.11.04 23:01:01 delay_seconds=0 sent=0 retcode=10014 invalid volume
+CS	0	22:29:13.377	Reversal_Recovery_Check (USTEC,M1)	2026.11.04 23:01:01   WARNING close rejected; controlled retry remains active
+CS	0	22:29:13.377	Reversal_Recovery_Check (USTEC,M1)	2026.11.04 23:01:06   FAULT CLOSE_REQUEST case=3 attempt=2 time=1793833266000
+CS	2	22:29:13.377	Trades	2026.11.04 23:01:06   failed market buy 0.05 USTEC, close #6 sell 0.1 USTEC 28456.30 [Invalid volume]
+CS	0	22:29:13.377	Reversal_Recovery_Check (USTEC,M1)	2026.11.04 23:01:06   CTrade::OrderSend: market buy 0.05 position #6 USTEC [invalid volume]
+CS	0	22:29:13.377	Reversal_Recovery_Check (USTEC,M1)	2026.11.04 23:01:06   FAULT NATIVE_REJECT case=3 sent=0 retcode=10014 position=6
+CS	0	22:29:13.377	Reversal_Recovery_Check (USTEC,M1)	2026.11.04 23:01:06   CLOSE ticket=6 first_fill=2026.11.04 22:49:00 due=2026.11.04 23:01:01 attempt=2026.11.04 23:01:06 delay_seconds=5 sent=0 retcode=10014 invalid volume
+CS	0	22:29:13.377	Reversal_Recovery_Check (USTEC,M1)	2026.11.04 23:01:11   FAULT CLOSE_REQUEST case=3 attempt=3 time=1793833271000
+CS	2	22:29:13.377	Trades	2026.11.04 23:01:11   failed market buy 0.05 USTEC, close #6 sell 0.1 USTEC 28456.30 [Invalid volume]
+CS	0	22:29:13.377	Reversal_Recovery_Check (USTEC,M1)	2026.11.04 23:01:11   CTrade::OrderSend: market buy 0.05 position #6 USTEC [invalid volume]
+CS	0	22:29:13.377	Reversal_Recovery_Check (USTEC,M1)	2026.11.04 23:01:11   FAULT NATIVE_REJECT case=3 sent=0 retcode=10014 position=6
+CS	0	22:29:13.377	Reversal_Recovery_Check (USTEC,M1)	2026.11.04 23:01:11   CLOSE ticket=6 first_fill=2026.11.04 22:49:00 due=2026.11.04 23:01:01 attempt=2026.11.04 23:01:11 delay_seconds=10 sent=0 retcode=10014 invalid volume
+CS	0	22:29:13.377	Reversal_Recovery_Check (USTEC,M1)	2026.11.04 23:01:16   FAULT CLOSE_REQUEST case=3 attempt=4 time=1793833276000
+CS	0	22:29:13.377	Trade	2026.11.04 23:01:16   market buy 0.1 USTEC, close #6 (28483.30 / 28484.30)
+CS	0	22:29:13.377	Trades	2026.11.04 23:01:16   deal #7 buy 0.1 USTEC at 28484.30 done (based on order #7)
+CS	0	22:29:13.377	Trade	2026.11.04 23:01:16   deal performed [#7 buy 0.1 USTEC at 28484.30]
+CS	0	22:29:13.377	Trade	2026.11.04 23:01:16   order performed buy 0.1 at 28484.30 [#7 buy 0.1 USTEC at 28484.30]
+CS	0	22:29:13.377	Reversal_Recovery_Check (USTEC,M1)	2026.11.04 23:01:16   CTrade::OrderSend: market buy 0.10 position #6 USTEC [done at 28484.30]
+CS	0	22:29:13.377	Reversal_Recovery_Check (USTEC,M1)	2026.11.04 23:01:16   CLOSE ticket=6 first_fill=2026.11.04 22:49:00 due=2026.11.04 23:01:01 attempt=2026.11.04 23:01:16 delay_seconds=15 sent=1 retcode=10009 done at 28484.30
+CS	0	22:29:13.377	Reversal_Recovery_Check (USTEC,M1)	2026.11.04 23:01:16   FILL deal=7 position=6 entry=1 time_msc=1793833276000 price=28484.30 volume=0.10000000
+CS	0	22:29:13.377	Reversal_Recovery_Check (USTEC,M1)	2026.11.04 23:01:16   FAULT EXIT case=3 elapsed_msc=735778 entry_msc=1793832540222 exit_msc=1793833276000
+CS	0	22:29:13.464	Reversal_Recovery_Check (USTEC,M1)	2026.11.05 22:49:00   SIGNAL symbol=USTEC mode=BROKER_SESSION_OPEN reference_time=2026.11.05 01:00:00 reference=28536.20 Bid=26735.40 side=BUY lots=0.10000000 scheduled=2026.11.05 22:49:00 quote=2026.11.05 22:49:00
+CS	0	22:29:13.464	Reversal_Recovery_Check (USTEC,M1)	2026.11.05 22:49:00   VOLUME balance=995.72 currency=USD lots_per_1000=1.00000000 step=0.10000000 lots=0.10000000
+CS	0	22:29:13.464	Reversal_Recovery_Check (USTEC,M1)	2026.11.05 22:49:00   VOLUME_MODE mode=FIXED_LOTS fixed_lots=0.10000000
+CS	0	22:29:13.464	Reversal_Recovery_Check (USTEC,M1)	2026.11.05 22:49:00   FAULT ENTRY_REQUEST case=4 attempt=1 time=1793918940000
+CS	2	22:29:13.465	Trades	2026.11.05 22:49:00   failed market buy 0.05 USTEC [Invalid volume]
+CS	0	22:29:13.465	Reversal_Recovery_Check (USTEC,M1)	2026.11.05 22:49:00   CTrade::OrderSend: market buy 0.05 USTEC [invalid volume]
+CS	0	22:29:13.465	Reversal_Recovery_Check (USTEC,M1)	2026.11.05 22:49:00   FAULT NATIVE_REJECT case=4 sent=0 retcode=10014 position=0
+CS	0	22:29:13.465	Reversal_Recovery_Check (USTEC,M1)	2026.11.05 22:49:00   ENTRY_RESULT sent=0 retcode=10014 invalid volume order=0 deal=0
+CS	0	22:29:13.465	Reversal_Recovery_Check (USTEC,M1)	2026.11.05 22:49:00   ENTRY rejected or uncertain; no resubmission today. Check terminal history.
+CS	0	22:29:13.465	Reversal_Recovery_Check (USTEC,M1)	2026.11.05 22:49:01   Reversal EA 2.0 ready symbol=USTEC entry=22:49:00 hold=720 mode=BROKER_SESSION_OPEN brokerDST=BROKER_DST_US UTCwinter=2 UTCsummer=3
+CS	0	22:29:13.465	Reversal_Recovery_Check (USTEC,M1)	2026.11.05 22:49:01   No SL/TP. One submission per day, no entry retry.
+CS	0	22:29:13.465	Reversal_Recovery_Check (USTEC,M1)	2026.11.05 22:49:01   FAULT RESTART case=4 result=0 positions=0 now=1793918941000 erase_intent=0
+CS	0	22:29:13.465	Reversal_Recovery_Check (USTEC,M1)	2026.11.05 22:49:01   SKIP symbol=USTEC scheduled=2026.11.05 22:49:00 reason=durable daily order intent already exists
+CS	0	22:29:13.555	Reversal_Recovery_Check (USTEC,M1)	2026.11.06 22:49:00   SIGNAL symbol=USTEC mode=BROKER_SESSION_OPEN reference_time=2026.11.06 01:00:00 reference=26544.30 Bid=27023.20 side=SELL lots=0.10000000 scheduled=2026.11.06 22:49:00 quote=2026.11.06 22:49:00
+CS	0	22:29:13.555	Reversal_Recovery_Check (USTEC,M1)	2026.11.06 22:49:00   VOLUME balance=995.72 currency=USD lots_per_1000=1.00000000 step=0.10000000 lots=0.10000000
+CS	0	22:29:13.555	Reversal_Recovery_Check (USTEC,M1)	2026.11.06 22:49:00   VOLUME_MODE mode=FIXED_LOTS fixed_lots=0.10000000
+CS	0	22:29:13.555	Reversal_Recovery_Check (USTEC,M1)	2026.11.06 22:49:00   FAULT ENTRY_REQUEST case=5 attempt=1 time=1794005340000
+CS	0	22:29:13.555	Trade	2026.11.06 22:49:00   market sell 0.1 USTEC (27023.20 / 27024.10)
+CS	0	22:29:13.555	Trades	2026.11.06 22:49:00   deal #8 sell 0.1 USTEC at 27023.20 done (based on order #8)
+CS	0	22:29:13.555	Trade	2026.11.06 22:49:00   deal performed [#8 sell 0.1 USTEC at 27023.20]
+CS	0	22:29:13.555	Trade	2026.11.06 22:49:00   order performed sell 0.1 at 27023.20 [#8 sell 0.1 USTEC at 27023.20]
+CS	0	22:29:13.555	Reversal_Recovery_Check (USTEC,M1)	2026.11.06 22:49:00   CTrade::OrderSend: market sell 0.10 USTEC [done at 27023.20]
+CS	0	22:29:13.555	Reversal_Recovery_Check (USTEC,M1)	2026.11.06 22:49:00   ENTRY_RESULT sent=1 retcode=10009 done at 27023.20 order=8 deal=8
+CS	0	22:29:13.555	Reversal_Recovery_Check (USTEC,M1)	2026.11.06 22:49:00   FILL deal=8 position=8 entry=0 time_msc=1794005340028 price=27023.20 volume=0.10000000
+CS	0	22:29:13.559	Reversal_Recovery_Check (USTEC,M1)	2026.11.06 23:01:01   FAULT CONNECTION_FLAG down
+CS	0	22:29:13.559	Reversal_Recovery_Check (USTEC,M1)	2026.11.06 23:01:01   WARNING position overdue; automated trading unavailable
+CS	0	22:29:13.559	Reversal_Recovery_Check (USTEC,M1)	2026.11.06 23:01:11   Reversal EA 2.0 ready symbol=USTEC entry=22:49:00 hold=720 mode=BROKER_SESSION_OPEN brokerDST=BROKER_DST_US UTCwinter=2 UTCsummer=3
+CS	0	22:29:13.559	Reversal_Recovery_Check (USTEC,M1)	2026.11.06 23:01:11   No SL/TP. One submission per day, no entry retry.
+CS	0	22:29:13.559	Reversal_Recovery_Check (USTEC,M1)	2026.11.06 23:01:11   FAULT RESTART case=5 result=0 positions=1 now=1794006071000 erase_intent=0
+CS	0	22:29:13.559	Reversal_Recovery_Check (USTEC,M1)	2026.11.06 23:01:11   WARNING position overdue; automated trading unavailable
+CS	0	22:29:13.559	Reversal_Recovery_Check (USTEC,M1)	2026.11.06 23:01:11   SKIP symbol=USTEC scheduled=2026.11.06 22:49:00 reason=durable daily order intent already exists
+CS	0	22:29:13.559	Reversal_Recovery_Check (USTEC,M1)	2026.11.06 23:01:31   FAULT CONNECTION_FLAG restored
+CS	0	22:29:13.559	Reversal_Recovery_Check (USTEC,M1)	2026.11.06 23:01:31   FAULT CLOSE_REQUEST case=5 attempt=1 time=1794006091000
+CS	0	22:29:13.559	Trade	2026.11.06 23:01:31   market buy 0.1 USTEC, close #8 (26974.60 / 26975.60)
+CS	0	22:29:13.559	Trades	2026.11.06 23:01:31   deal #9 buy 0.1 USTEC at 26975.60 done (based on order #9)
+CS	0	22:29:13.559	Trade	2026.11.06 23:01:31   deal performed [#9 buy 0.1 USTEC at 26975.60]
+CS	0	22:29:13.559	Trade	2026.11.06 23:01:31   order performed buy 0.1 at 26975.60 [#9 buy 0.1 USTEC at 26975.60]
+CS	0	22:29:13.559	Reversal_Recovery_Check (USTEC,M1)	2026.11.06 23:01:31   CTrade::OrderSend: market buy 0.10 position #8 USTEC [done at 26975.60]
+CS	0	22:29:13.559	Reversal_Recovery_Check (USTEC,M1)	2026.11.06 23:01:31   CLOSE ticket=8 first_fill=2026.11.06 22:49:00 due=2026.11.06 23:01:01 attempt=2026.11.06 23:01:31 delay_seconds=30 sent=1 retcode=10009 done at 26975.60
+CS	0	22:29:13.559	Reversal_Recovery_Check (USTEC,M1)	2026.11.06 23:01:31   FILL deal=9 position=8 entry=1 time_msc=1794006091091 price=26975.60 volume=0.10000000
+CS	0	22:29:13.559	Reversal_Recovery_Check (USTEC,M1)	2026.11.06 23:01:31   FAULT EXIT case=5 elapsed_msc=751063 entry_msc=1794005340028 exit_msc=1794006091091
+CS	0	22:29:13.656	Reversal_Recovery_Check (USTEC,M1)	2026.11.09 22:49:00   SIGNAL symbol=USTEC mode=BROKER_SESSION_OPEN reference_time=2026.11.09 01:00:00 reference=26814.80 Bid=27996.80 side=SELL lots=0.10000000 scheduled=2026.11.09 22:49:00 quote=2026.11.09 22:49:00
+CS	0	22:29:13.656	Reversal_Recovery_Check (USTEC,M1)	2026.11.09 22:49:00   VOLUME balance=1000.48 currency=USD lots_per_1000=1.00000000 step=0.10000000 lots=0.10000000
+CS	0	22:29:13.656	Reversal_Recovery_Check (USTEC,M1)	2026.11.09 22:49:00   VOLUME_MODE mode=FIXED_LOTS fixed_lots=0.10000000
+CS	0	22:29:13.656	Reversal_Recovery_Check (USTEC,M1)	2026.11.09 22:49:00   FAULT ENTRY_REQUEST case=6 attempt=1 time=1794264540000
+CS	0	22:29:13.656	Trade	2026.11.09 22:49:00   market sell 0.1 USTEC (27996.80 / 27997.70)
+CS	0	22:29:13.656	Trades	2026.11.09 22:49:00   deal #10 sell 0.1 USTEC at 27996.80 done (based on order #10)
+CS	0	22:29:13.656	Trade	2026.11.09 22:49:00   deal performed [#10 sell 0.1 USTEC at 27996.80]
+CS	0	22:29:13.656	Trade	2026.11.09 22:49:00   order performed sell 0.1 at 27996.80 [#10 sell 0.1 USTEC at 27996.80]
+CS	0	22:29:13.656	Reversal_Recovery_Check (USTEC,M1)	2026.11.09 22:49:00   CTrade::OrderSend: market sell 0.10 USTEC [done at 27996.80]
+CS	0	22:29:13.656	Reversal_Recovery_Check (USTEC,M1)	2026.11.09 22:49:00   ENTRY_RESULT sent=1 retcode=10009 done at 27996.80 order=10 deal=10
+CS	0	22:29:13.656	Reversal_Recovery_Check (USTEC,M1)	2026.11.09 22:49:00   FILL deal=10 position=10 entry=0 time_msc=1794264540135 price=27996.80 volume=0.10000000
+CS	0	22:29:13.659	Reversal_Recovery_Check (USTEC,M1)	2026.11.09 23:01:01   FAULT CLOSE_REQUEST case=6 attempt=1 time=1794265261000
+CS	0	22:29:13.659	Reversal_Recovery_Check (USTEC,M1)	2026.11.09 23:01:01   FAULT SEND_CONNECTION case=6 retcode=10031
+CS	0	22:29:13.659	Reversal_Recovery_Check (USTEC,M1)	2026.11.09 23:01:01   CLOSE ticket=10 first_fill=2026.11.09 22:49:00 due=2026.11.09 23:01:01 attempt=2026.11.09 23:01:01 delay_seconds=0 sent=0 retcode=10031 no connection
+CS	0	22:29:13.659	Reversal_Recovery_Check (USTEC,M1)	2026.11.09 23:01:01   WARNING close rejected; controlled retry remains active
+CS	0	22:29:13.659	Reversal_Recovery_Check (USTEC,M1)	2026.11.09 23:01:06   FAULT CLOSE_REQUEST case=6 attempt=2 time=1794265266000
+CS	0	22:29:13.659	Reversal_Recovery_Check (USTEC,M1)	2026.11.09 23:01:06   FAULT SEND_CONNECTION case=6 retcode=10031
+CS	0	22:29:13.659	Reversal_Recovery_Check (USTEC,M1)	2026.11.09 23:01:06   CLOSE ticket=10 first_fill=2026.11.09 22:49:00 due=2026.11.09 23:01:01 attempt=2026.11.09 23:01:06 delay_seconds=5 sent=0 retcode=10031 no connection
+CS	0	22:29:13.659	Reversal_Recovery_Check (USTEC,M1)	2026.11.09 23:01:11   FAULT CLOSE_REQUEST case=6 attempt=3 time=1794265271000
+CS	0	22:29:13.659	Reversal_Recovery_Check (USTEC,M1)	2026.11.09 23:01:11   FAULT SEND_CONNECTION case=6 retcode=10031
+CS	0	22:29:13.659	Reversal_Recovery_Check (USTEC,M1)	2026.11.09 23:01:11   CLOSE ticket=10 first_fill=2026.11.09 22:49:00 due=2026.11.09 23:01:01 attempt=2026.11.09 23:01:11 delay_seconds=10 sent=0 retcode=10031 no connection
+CS	0	22:29:13.659	Reversal_Recovery_Check (USTEC,M1)	2026.11.09 23:01:16   FAULT CLOSE_REQUEST case=6 attempt=4 time=1794265276000
+CS	0	22:29:13.659	Trade	2026.11.09 23:01:16   market buy 0.1 USTEC, close #10 (27891.40 / 27892.40)
+CS	0	22:29:13.659	Trades	2026.11.09 23:01:16   deal #11 buy 0.1 USTEC at 27892.40 done (based on order #11)
+CS	0	22:29:13.659	Trade	2026.11.09 23:01:16   deal performed [#11 buy 0.1 USTEC at 27892.40]
+CS	0	22:29:13.659	Trade	2026.11.09 23:01:16   order performed buy 0.1 at 27892.40 [#11 buy 0.1 USTEC at 27892.40]
+CS	0	22:29:13.659	Reversal_Recovery_Check (USTEC,M1)	2026.11.09 23:01:16   CTrade::OrderSend: market buy 0.10 position #10 USTEC [done at 27892.40]
+CS	0	22:29:13.659	Reversal_Recovery_Check (USTEC,M1)	2026.11.09 23:01:16   CLOSE ticket=10 first_fill=2026.11.09 22:49:00 due=2026.11.09 23:01:01 attempt=2026.11.09 23:01:16 delay_seconds=15 sent=1 retcode=10009 done at 27892.40
+CS	0	22:29:13.659	Reversal_Recovery_Check (USTEC,M1)	2026.11.09 23:01:16   FILL deal=11 position=10 entry=1 time_msc=1794265276151 price=27892.40 volume=0.10000000
+CS	0	22:29:13.659	Reversal_Recovery_Check (USTEC,M1)	2026.11.09 23:01:16   FAULT EXIT case=6 elapsed_msc=736016 entry_msc=1794264540135 exit_msc=1794265276151
+CS	0	22:29:13.743	Reversal_Recovery_Check (USTEC,M1)	2026.11.10 22:49:00   SIGNAL symbol=USTEC mode=BROKER_SESSION_OPEN reference_time=2026.11.10 01:00:00 reference=27966.90 Bid=27715.60 side=BUY lots=0.10000000 scheduled=2026.11.10 22:49:00 quote=2026.11.10 22:49:00
+CS	0	22:29:13.743	Reversal_Recovery_Check (USTEC,M1)	2026.11.10 22:49:00   VOLUME balance=1010.92 currency=USD lots_per_1000=1.00000000 step=0.10000000 lots=0.10000000
+CS	0	22:29:13.743	Reversal_Recovery_Check (USTEC,M1)	2026.11.10 22:49:00   VOLUME_MODE mode=FIXED_LOTS fixed_lots=0.10000000
+CS	0	22:29:13.743	Reversal_Recovery_Check (USTEC,M1)	2026.11.10 22:49:00   FAULT ENTRY_REQUEST case=7 attempt=1 time=1794350940000
+CS	0	22:29:13.743	Trade	2026.11.10 22:49:00   market buy 0.1 USTEC (27715.60 / 27716.50)
+CS	0	22:29:13.743	Trades	2026.11.10 22:49:00   deal #12 buy 0.1 USTEC at 27716.50 done (based on order #12)
+CS	0	22:29:13.744	Trade	2026.11.10 22:49:00   deal performed [#12 buy 0.1 USTEC at 27716.50]
+CS	0	22:29:13.744	Trade	2026.11.10 22:49:00   order performed buy 0.1 at 27716.50 [#12 buy 0.1 USTEC at 27716.50]
+CS	0	22:29:13.744	Reversal_Recovery_Check (USTEC,M1)	2026.11.10 22:49:00   CTrade::OrderSend: market buy 0.10 USTEC [done at 27716.50]
+CS	0	22:29:13.744	Reversal_Recovery_Check (USTEC,M1)	2026.11.10 22:49:00   ENTRY_RESULT sent=1 retcode=10009 done at 27716.50 order=12 deal=12
+CS	0	22:29:13.744	Reversal_Recovery_Check (USTEC,M1)	2026.11.10 22:49:00   FILL deal=12 position=12 entry=0 time_msc=1794350940183 price=27716.50 volume=0.10000000
+CS	0	22:29:13.746	Reversal_Recovery_Check (USTEC,M1)	2026.11.10 23:01:01   FAULT CLOSE_REQUEST case=7 attempt=1 time=1794351661000
+CS	0	22:29:13.746	Trade	2026.11.10 23:01:01   market sell 0.1 USTEC, close #12 (27739.90 / 27740.90)
+CS	0	22:29:13.747	Trades	2026.11.10 23:01:01   deal #13 sell 0.1 USTEC at 27739.90 done (based on order #13)
+CS	0	22:29:13.747	Trade	2026.11.10 23:01:01   deal performed [#13 sell 0.1 USTEC at 27739.90]
+CS	0	22:29:13.747	Trade	2026.11.10 23:01:01   order performed sell 0.1 at 27739.90 [#13 sell 0.1 USTEC at 27739.90]
+CS	0	22:29:13.747	Reversal_Recovery_Check (USTEC,M1)	2026.11.10 23:01:01   CTrade::OrderSend: market sell 0.10 position #12 USTEC [done at 27739.90]
+CS	0	22:29:13.747	Reversal_Recovery_Check (USTEC,M1)	2026.11.10 23:01:01   CLOSE ticket=12 first_fill=2026.11.10 22:49:00 due=2026.11.10 23:01:01 attempt=2026.11.10 23:01:01 delay_seconds=0 sent=1 retcode=10009 done at 27739.90
+CS	0	22:29:13.747	Reversal_Recovery_Check (USTEC,M1)	2026.11.10 23:01:01   FILL deal=13 position=12 entry=1 time_msc=1794351661040 price=27739.90 volume=0.10000000
+CS	0	22:29:13.747	Reversal_Recovery_Check (USTEC,M1)	2026.11.10 23:01:01   FAULT EXIT case=7 elapsed_msc=720857 entry_msc=1794350940183 exit_msc=1794351661040
+CS	0	22:29:13.747	Reversal_Recovery_Check (USTEC,M1)	2026.11.10 23:01:03   Reversal EA 2.0 ready symbol=USTEC entry=22:49:00 hold=720 mode=BROKER_SESSION_OPEN brokerDST=BROKER_DST_US UTCwinter=2 UTCsummer=3
+CS	0	22:29:13.747	Reversal_Recovery_Check (USTEC,M1)	2026.11.10 23:01:03   No SL/TP. One submission per day, no entry retry.
+CS	0	22:29:13.747	Reversal_Recovery_Check (USTEC,M1)	2026.11.10 23:01:03   FAULT RESTART case=7 result=0 positions=0 now=1794351663000 erase_intent=0
+CS	0	22:29:13.747	Reversal_Recovery_Check (USTEC,M1)	2026.11.10 23:01:03   SKIP symbol=USTEC scheduled=2026.11.10 22:49:00 reason=durable daily order intent already exists
+CS	0	22:29:13.829	Reversal_Recovery_Check (USTEC,M1)	2026.11.11 22:49:00   SIGNAL symbol=USTEC mode=BROKER_SESSION_OPEN reference_time=2026.11.11 01:00:00 reference=27779.80 Bid=28425.50 side=SELL lots=0.10000000 scheduled=2026.11.11 22:49:00 quote=2026.11.11 22:49:00
+CS	0	22:29:13.829	Reversal_Recovery_Check (USTEC,M1)	2026.11.11 22:49:00   VOLUME balance=1013.26 currency=USD lots_per_1000=1.00000000 step=0.10000000 lots=0.10000000
+CS	0	22:29:13.829	Reversal_Recovery_Check (USTEC,M1)	2026.11.11 22:49:00   VOLUME_MODE mode=FIXED_LOTS fixed_lots=0.10000000
+CS	0	22:29:13.829	Reversal_Recovery_Check (USTEC,M1)	2026.11.11 22:49:00   FAULT ENTRY_REQUEST case=8 attempt=1 time=1794437340000
+CS	0	22:29:13.829	Trade	2026.11.11 22:49:00   market sell 0.1 USTEC (28425.50 / 28426.40)
+CS	0	22:29:13.829	Trades	2026.11.11 22:49:00   deal #14 sell 0.1 USTEC at 28425.50 done (based on order #14)
+CS	0	22:29:13.829	Trade	2026.11.11 22:49:00   deal performed [#14 sell 0.1 USTEC at 28425.50]
+CS	0	22:29:13.829	Trade	2026.11.11 22:49:00   order performed sell 0.1 at 28425.50 [#14 sell 0.1 USTEC at 28425.50]
+CS	0	22:29:13.829	Reversal_Recovery_Check (USTEC,M1)	2026.11.11 22:49:00   CTrade::OrderSend: market sell 0.10 USTEC [done at 28425.50]
+CS	0	22:29:13.829	Reversal_Recovery_Check (USTEC,M1)	2026.11.11 22:49:00   ENTRY_RESULT sent=1 retcode=10009 done at 28425.50 order=14 deal=14
+CS	0	22:29:13.829	Reversal_Recovery_Check (USTEC,M1)	2026.11.11 22:49:00   FILL deal=14 position=14 entry=0 time_msc=1794437340063 price=28425.50 volume=0.10000000
+CS	0	22:29:13.830	Reversal_Recovery_Check (USTEC,M1)	2026.11.11 22:50:01   Reversal EA 2.0 ready symbol=USTEC entry=22:49:00 hold=720 mode=BROKER_SESSION_OPEN brokerDST=BROKER_DST_US UTCwinter=2 UTCsummer=3
+CS	0	22:29:13.830	Reversal_Recovery_Check (USTEC,M1)	2026.11.11 22:50:01   No SL/TP. One submission per day, no entry retry.
+CS	0	22:29:13.830	Reversal_Recovery_Check (USTEC,M1)	2026.11.11 22:50:01   FAULT RESTART case=8 result=0 positions=1 now=1794437401000 erase_intent=0
+CS	0	22:29:13.830	Reversal_Recovery_Check (USTEC,M1)	2026.11.11 22:50:01   SKIP symbol=USTEC scheduled=2026.11.11 22:49:00 reason=durable daily order intent already exists
+CS	0	22:29:13.833	Reversal_Recovery_Check (USTEC,M1)	2026.11.11 23:00:51   FAULT HISTORY unavailable
+CS	0	22:29:13.833	Reversal_Recovery_Check (USTEC,M1)	2026.11.11 23:00:51   WARNING entry history unavailable or ownership unsafe; close deferred
+CS	0	22:29:13.833	Reversal_Recovery_Check (USTEC,M1)	2026.11.11 23:01:21   FAULT HISTORY restored
+CS	0	22:29:13.833	Reversal_Recovery_Check (USTEC,M1)	2026.11.11 23:01:21   FAULT CLOSE_REQUEST case=8 attempt=1 time=1794438081000
+CS	0	22:29:13.833	Trade	2026.11.11 23:01:21   market buy 0.1 USTEC, close #14 (28400.20 / 28401.20)
+CS	0	22:29:13.833	Trades	2026.11.11 23:01:21   deal #15 buy 0.1 USTEC at 28401.20 done (based on order #15)
+CS	0	22:29:13.833	Trade	2026.11.11 23:01:21   deal performed [#15 buy 0.1 USTEC at 28401.20]
+CS	0	22:29:13.833	Trade	2026.11.11 23:01:21   order performed buy 0.1 at 28401.20 [#15 buy 0.1 USTEC at 28401.20]
+CS	0	22:29:13.834	Reversal_Recovery_Check (USTEC,M1)	2026.11.11 23:01:21   CTrade::OrderSend: market buy 0.10 position #14 USTEC [done at 28401.20]
+CS	0	22:29:13.834	Reversal_Recovery_Check (USTEC,M1)	2026.11.11 23:01:21   CLOSE ticket=14 first_fill=2026.11.11 22:49:00 due=2026.11.11 23:01:01 attempt=2026.11.11 23:01:21 delay_seconds=20 sent=1 retcode=10009 done at 28401.20
+CS	0	22:29:13.834	Reversal_Recovery_Check (USTEC,M1)	2026.11.11 23:01:21   FILL deal=15 position=14 entry=1 time_msc=1794438081042 price=28401.20 volume=0.10000000
+CS	0	22:29:13.834	Reversal_Recovery_Check (USTEC,M1)	2026.11.11 23:01:21   FAULT EXIT case=8 elapsed_msc=740979 entry_msc=1794437340063 exit_msc=1794438081042
+CS	0	22:29:13.910	Reversal_Recovery_Check (USTEC,M1)	2026.11.12 22:49:00   SIGNAL symbol=USTEC mode=BROKER_SESSION_OPEN reference_time=2026.11.12 01:00:00 reference=28096.30 Bid=28267.00 side=SELL lots=0.10000000 scheduled=2026.11.12 22:49:00 quote=2026.11.12 22:49:00
+CS	0	22:29:13.910	Reversal_Recovery_Check (USTEC,M1)	2026.11.12 22:49:00   VOLUME balance=1015.69 currency=USD lots_per_1000=1.00000000 step=0.10000000 lots=0.10000000
+CS	0	22:29:13.910	Reversal_Recovery_Check (USTEC,M1)	2026.11.12 22:49:00   VOLUME_MODE mode=FIXED_LOTS fixed_lots=0.10000000
+CS	0	22:29:13.910	Reversal_Recovery_Check (USTEC,M1)	2026.11.12 22:49:00   FAULT ENTRY_REQUEST case=9 attempt=1 time=1794523740000
+CS	0	22:29:13.910	Trade	2026.11.12 22:49:00   market sell 0.1 USTEC (28267.00 / 28267.90)
+CS	0	22:29:13.910	Trades	2026.11.12 22:49:00   deal #16 sell 0.1 USTEC at 28267.00 done (based on order #16)
+CS	0	22:29:13.910	Trade	2026.11.12 22:49:00   deal performed [#16 sell 0.1 USTEC at 28267.00]
+CS	0	22:29:13.910	Trade	2026.11.12 22:49:00   order performed sell 0.1 at 28267.00 [#16 sell 0.1 USTEC at 28267.00]
+CS	0	22:29:13.910	Reversal_Recovery_Check (USTEC,M1)	2026.11.12 22:49:00   CTrade::OrderSend: market sell 0.10 USTEC [done at 28267.00]
+CS	0	22:29:13.910	Reversal_Recovery_Check (USTEC,M1)	2026.11.12 22:49:00   ENTRY_RESULT sent=1 retcode=10009 done at 28267.00 order=16 deal=16
+CS	0	22:29:13.910	Reversal_Recovery_Check (USTEC,M1)	2026.11.12 22:49:00   FILL deal=16 position=16 entry=0 time_msc=1794523740195 price=28267.00 volume=0.10000000
+CS	0	22:29:13.913	Reversal_Recovery_Check (USTEC,M1)	2026.11.12 23:01:01   FAULT CLOSE_REQUEST case=9 attempt=1 time=1794524461000
+CS	0	22:29:13.913	Trade	2026.11.12 23:01:01   market buy 0.1 USTEC, close #16 (28282.00 / 28283.00)
+CS	0	22:29:13.913	Trades	2026.11.12 23:01:01   deal #17 buy 0.1 USTEC at 28283.00 done (based on order #17)
+CS	0	22:29:13.913	Trade	2026.11.12 23:01:01   deal performed [#17 buy 0.1 USTEC at 28283.00]
+CS	0	22:29:13.913	Trade	2026.11.12 23:01:01   order performed buy 0.1 at 28283.00 [#17 buy 0.1 USTEC at 28283.00]
+CS	0	22:29:13.914	Reversal_Recovery_Check (USTEC,M1)	2026.11.12 23:01:01   CTrade::OrderSend: market buy 0.10 position #16 USTEC [done at 28283.00]
+CS	0	22:29:13.914	Reversal_Recovery_Check (USTEC,M1)	2026.11.12 23:01:01   CLOSE ticket=16 first_fill=2026.11.12 22:49:00 due=2026.11.12 23:01:01 attempt=2026.11.12 23:01:01 delay_seconds=0 sent=1 retcode=10009 done at 28283.00
+CS	0	22:29:13.914	Reversal_Recovery_Check (USTEC,M1)	2026.11.12 23:01:01   FILL deal=17 position=16 entry=1 time_msc=1794524461042 price=28283.00 volume=0.10000000
+CS	0	22:29:13.914	Reversal_Recovery_Check (USTEC,M1)	2026.11.12 23:01:01   FAULT EXIT case=9 elapsed_msc=720847 entry_msc=1794523740195 exit_msc=1794524461042
+CS	0	22:29:13.914	Reversal_Recovery_Check (USTEC,M1)	2026.11.12 23:01:03   Reversal EA 2.0 ready symbol=USTEC entry=22:49:00 hold=720 mode=BROKER_SESSION_OPEN brokerDST=BROKER_DST_US UTCwinter=2 UTCsummer=3
+CS	0	22:29:13.914	Reversal_Recovery_Check (USTEC,M1)	2026.11.12 23:01:03   No SL/TP. One submission per day, no entry retry.
+CS	0	22:29:13.914	Reversal_Recovery_Check (USTEC,M1)	2026.11.12 23:01:03   FAULT RESTART case=9 result=0 positions=0 now=1794524463000 erase_intent=1
+CS	0	22:29:13.914	Reversal_Recovery_Check (USTEC,M1)	2026.11.12 23:01:03   SKIP symbol=USTEC scheduled=2026.11.12 22:49:00 reason=entry deal already exists today
+CS	0	22:29:13.916	Reversal_Recovery_Check (USTEC,M1)	2026.11.12 23:59:58   FAULT SUMMARY case=1 pass=1 entries=1 in=1 out=1 restarts=1 close_requests=1 native_rejects=0 send_errors=0 connection_blocks=0 history_blocks=0
+CS	0	22:29:13.916	Reversal_Recovery_Check (USTEC,M1)	2026.11.12 23:59:58   FAULT SUMMARY case=2 pass=1 entries=1 in=1 out=1 restarts=1 close_requests=1 native_rejects=0 send_errors=0 connection_blocks=0 history_blocks=0
+CS	0	22:29:13.916	Reversal_Recovery_Check (USTEC,M1)	2026.11.12 23:59:58   FAULT SUMMARY case=3 pass=1 entries=1 in=1 out=1 restarts=0 close_requests=4 native_rejects=3 send_errors=0 connection_blocks=0 history_blocks=0
+CS	0	22:29:13.916	Reversal_Recovery_Check (USTEC,M1)	2026.11.12 23:59:58   FAULT SUMMARY case=4 pass=1 entries=1 in=0 out=0 restarts=1 close_requests=0 native_rejects=1 send_errors=0 connection_blocks=0 history_blocks=0
+CS	0	22:29:13.916	Reversal_Recovery_Check (USTEC,M1)	2026.11.12 23:59:58   FAULT SUMMARY case=5 pass=1 entries=1 in=1 out=1 restarts=1 close_requests=1 native_rejects=0 send_errors=0 connection_blocks=159 history_blocks=0
+CS	0	22:29:13.916	Reversal_Recovery_Check (USTEC,M1)	2026.11.12 23:59:58   FAULT SUMMARY case=6 pass=1 entries=1 in=1 out=1 restarts=0 close_requests=4 native_rejects=0 send_errors=3 connection_blocks=0 history_blocks=0
+CS	0	22:29:13.916	Reversal_Recovery_Check (USTEC,M1)	2026.11.12 23:59:58   FAULT SUMMARY case=7 pass=1 entries=1 in=1 out=1 restarts=1 close_requests=1 native_rejects=0 send_errors=0 connection_blocks=0 history_blocks=0
+CS	0	22:29:13.916	Reversal_Recovery_Check (USTEC,M1)	2026.11.12 23:59:58   FAULT SUMMARY case=8 pass=1 entries=1 in=1 out=1 restarts=1 close_requests=1 native_rejects=0 send_errors=0 connection_blocks=0 history_blocks=164
+CS	0	22:29:13.916	Reversal_Recovery_Check (USTEC,M1)	2026.11.12 23:59:58   FAULT SUMMARY case=9 pass=1 entries=1 in=1 out=1 restarts=1 close_requests=1 native_rejects=0 send_errors=0 connection_blocks=0 history_blocks=0
+CS	0	22:29:13.916	Reversal_Recovery_Check (USTEC,M1)	2026.11.12 23:59:58   FAULT FINAL passed=9 expected=9 open_positions=0
+CS	0	22:29:13.916	Tester	final balance 1014.09 USD
+CS	0	22:29:13.916	Tester	OnTester result 9
+CS	0	22:29:13.933	Tester	USTEC,M1: 2967354 ticks, 12420 bars generated. Environment synchronized in 0:00:00.253. Test passed in 0:00:01.428 (including ticks preprocessing 0:00:00.328).
+CS	0	22:29:13.933	Tester	USTEC,M1: total time from login to stop testing 0:00:01.681 (including 0:00:00.253 for history data synchronization)
+CS	0	22:29:13.933	Tester	229 Mb memory used including 37 Mb of history data, 64 Mb of tick data
+CS	0	22:29:13.933	Tester	log file "C:\Users\NicuD\AppData\Roaming\MetaQuotes\Tester\6E8DC0E46ACF2FE335AFDF4D036C8396\Agent-127.0.0.1-3000\logs\20261113.log" written
+CS	0	22:29:13.934	Tester	test Experts\ReversalTime\Reversal_Recovery_Check.ex5 on USTEC,M1 thread finished
+CS	0	22:29:14.246	127.0.0.1	tester forced to close
+CS	0	22:29:14.246	127.0.0.1	prepare for shutdown
+CS	0	22:29:14.246	127.0.0.1	stop immediately
+CS	0	22:29:14.246	127.0.0.1	shutdown finished
+CS	0	22:29:14.557	Server	MetaTester 5 stopped

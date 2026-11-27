@@ -1,0 +1,342 @@
+[
+  {
+    "Path": "D:\\Files\\Proiecte\\Trading\\Proiecte Nicu\\EA MT5\\Sessivex EA\\README.md",
+    "Hash": "BFAE62A44A35F8649DC852A733F0CE7E38EF7C35CBAF7D38A684C62DC7C1DA9E"
+  },
+  {
+    "Path": "D:\\Files\\Proiecte\\Trading\\Proiecte Nicu\\EA MT5\\Sessivex EA\\DOCUMENTATION\\Reversal_EA_v2_Spec.txt",
+    "Hash": "5444B6697DF8F269C7F2F63246E3F5C0B46483E4200C860615D530D828416B21"
+  },
+  {
+    "Path": "D:\\Files\\Proiecte\\Trading\\Proiecte Nicu\\EA MT5\\Sessivex EA\\DOCUMENTATION\\Sessivex_EA_Ghid_Scurt_EN.md",
+    "Hash": "57C9030F8C79E02AA9D8E9599A415B8A237229C5DDC11BDF19F3F4095875DF35"
+  },
+  {
+    "Path": "D:\\Files\\Proiecte\\Trading\\Proiecte Nicu\\EA MT5\\Sessivex EA\\DOCUMENTATION\\Sessivex_EA_Ghid_Scurt.md",
+    "Hash": "07F652833ADD5148484B18B7F4D55715927DCB4CFF1A97A51A8E5B1B6AF7EBF4"
+  },
+  {
+    "Path": "D:\\Files\\Proiecte\\Trading\\Proiecte Nicu\\EA MT5\\Sessivex EA\\DOCUMENTATION\\Sessivex_EA_v2_0_Ghid.md",
+    "Hash": "0A7C4AD68CF06CBC4BA8DC0D489951BE4968C782FE9C11451E1F3DFCEB10BFE7"
+  },
+  {
+    "Path": "D:\\Files\\Proiecte\\Trading\\Proiecte Nicu\\EA MT5\\Sessivex EA\\DOCUMENTATION\\Sessivex_EA_v2_0_Spec.md",
+    "Hash": "E202D881932BDB61F72480A0758B339FFF3148EC4BAC12EBA644B50CB0F5B0E7"
+  },
+  {
+    "Path": "D:\\Files\\Proiecte\\Trading\\Proiecte Nicu\\EA MT5\\Sessivex EA\\EA\\compile_sessivex_v2_0.log",
+    "Hash": "4169F4521BF4038983C7C5B4B592ED72329CC504275C984AA4B70D6414F7A440"
+  },
+  {
+    "Path": "D:\\Files\\Proiecte\\Trading\\Proiecte Nicu\\EA MT5\\Sessivex EA\\EA\\compile_v2_0.log",
+    "Hash": "53D085BB4A4FECCEF440C95DA6636C2615E623A990151C22CEE92B65AAA46887"
+  },
+  {
+    "Path": "D:\\Files\\Proiecte\\Trading\\Proiecte Nicu\\EA MT5\\Sessivex EA\\EA\\Sessivex_Clock.mqh",
+    "Hash": "D91310C1253459F064050ABA1BB73DE6E7C619A086E9C6A2258AB28ADC530C07"
+  },
+  {
+    "Path": "D:\\Files\\Proiecte\\Trading\\Proiecte Nicu\\EA MT5\\Sessivex EA\\EA\\Sessivex_EA_v2_0.ex5",
+    "Hash": "24895D3F64091C0B589187CBCD04CF417C62CAD3BE5DDF90034DC6B22B8B51C9"
+  },
+  {
+    "Path": "D:\\Files\\Proiecte\\Trading\\Proiecte Nicu\\EA MT5\\Sessivex EA\\EA\\Sessivex_EA_v2_0.mq5",
+    "Hash": "E60037462134929C638718BAF09201B86F15D03BD75BEF57F3329D9D3417CE7E"
+  },
+  {
+    "Path": "D:\\Files\\Proiecte\\Trading\\Proiecte Nicu\\EA MT5\\Sessivex EA\\SETS\\US2000\\US2000H22M49SEC0HOLD105 DD2.set",
+    "Hash": "A179718C0067F90134061976192B018769E6A24E9D461F66BDD7708E16837B89"
+  },
+  {
+    "Path": "D:\\Files\\Proiecte\\Trading\\Proiecte Nicu\\EA MT5\\Sessivex EA\\SETS\\US30\\US30H22M47SEC0HOLD540.set",
+    "Hash": "2090E2FA80E9DD2485D9E007A07A15DF9866C4B63DC068367B9E411D74A786C0"
+  },
+  {
+    "Path": "D:\\Files\\Proiecte\\Trading\\Proiecte Nicu\\EA MT5\\Sessivex EA\\SETS\\US500\\US500H22M47SEC0HOLD510.set",
+    "Hash": "A9FAEBA871EC7D046ACF5402532341C0E8583E63A230D78D074719D9ABE3E28F"
+  },
+  {
+    "Path": "D:\\Files\\Proiecte\\Trading\\Proiecte Nicu\\EA MT5\\Sessivex EA\\SETS\\USTEC\\USTECH22M49SEC0HOLD420.set",
+    "Hash": "733DD2BD12DDEC27159BFE7A26CB3E356230C65857B1B63F5C26B5D9858DB526"
+  },
+  {
+    "Path": "D:\\Files\\Proiecte\\Trading\\Proiecte Nicu\\EA MT5\\Sessivex EA\\TESTS\\analyze_mt5.py",
+    "Hash": "33BAA57CC72C469132DF9823E3877F7C00ECD9AC41D89D59992C25F295B50ACD"
+  },
+  {
+    "Path": "D:\\Files\\Proiecte\\Trading\\Proiecte Nicu\\EA MT5\\Sessivex EA\\TESTS\\check_recovery.py",
+    "Hash": "C767A81AD86FC56EBD1524E816E24B1A05EAED53739BCA6E1954A02FB315F6E6"
+  },
+  {
+    "Path": "D:\\Files\\Proiecte\\Trading\\Proiecte Nicu\\EA MT5\\Sessivex EA\\TESTS\\check_seconds_modes.py",
+    "Hash": "3BBF6FE04BE7D602E84589DA50169D629B1BB3A071B88EF82D7D07D5BCDA8E61"
+  },
+  {
+    "Path": "D:\\Files\\Proiecte\\Trading\\Proiecte Nicu\\EA MT5\\Sessivex EA\\TESTS\\Checklist_v2_0.md",
+    "Hash": "35E564DE8F60F63F3B6CE7EDD9438FF67E902B55A2E279BAF5484F8FC1750273"
+  },
+  {
+    "Path": "D:\\Files\\Proiecte\\Trading\\Proiecte Nicu\\EA MT5\\Sessivex EA\\TESTS\\clock_test_result.txt",
+    "Hash": "FB24DBE7788FEB8A7BF118FB846FCCC7C0D18C083A5B36724691A41D84EA7807"
+  },
+  {
+    "Path": "D:\\Files\\Proiecte\\Trading\\Proiecte Nicu\\EA MT5\\Sessivex EA\\TESTS\\compile_recovery.log",
+    "Hash": "0E7119169AAA6315C67E148C3AA50A6E09243FA2DBAD6A6AB68F9EDE73BAD9BF"
+  },
+  {
+    "Path": "D:\\Files\\Proiecte\\Trading\\Proiecte Nicu\\EA MT5\\Sessivex EA\\TESTS\\compile_visual_check.log",
+    "Hash": "D83FCDB104DB5D4A3C74A0D16262766F65DD07FA736DB57D8BD21BE08A16C581"
+  },
+  {
+    "Path": "D:\\Files\\Proiecte\\Trading\\Proiecte Nicu\\EA MT5\\Sessivex EA\\TESTS\\Sessivex_Recovery_Check.ex5",
+    "Hash": "FE2BB4CA768F15A8E1DAC51A425C950275A2691FBC275E5B08F6C9D013569D9D"
+  },
+  {
+    "Path": "D:\\Files\\Proiecte\\Trading\\Proiecte Nicu\\EA MT5\\Sessivex EA\\TESTS\\Sessivex_Recovery_Check.mq5",
+    "Hash": "FA206B2AF4DB1FD6A14E5737BE4B519CC97BF9E98F2C1F78FECDE92F5528FDB2"
+  },
+  {
+    "Path": "D:\\Files\\Proiecte\\Trading\\Proiecte Nicu\\EA MT5\\Sessivex EA\\TESTS\\Sessivex_Visual_Check.ex5",
+    "Hash": "5A2C86B2793FC28A8637EEAD42705BD1F8744E957F0AF5F29059F31B84A34052"
+  },
+  {
+    "Path": "D:\\Files\\Proiecte\\Trading\\Proiecte Nicu\\EA MT5\\Sessivex EA\\TESTS\\Sessivex_Visual_Check.mq5",
+    "Hash": "798FAB3F82CAF54371435BDC28FCC365695B4E3CC38345F0E3D0E3F6CB623423"
+  },
+  {
+    "Path": "D:\\Files\\Proiecte\\Trading\\Proiecte Nicu\\EA MT5\\Sessivex EA\\TESTS\\test_clock.ps1",
+    "Hash": "7C59C22FB93132D627A2DC2A3443C9AF48EA7C183EE026A01AA687EAD4F6FA15"
+  },
+  {
+    "Path": "D:\\Files\\Proiecte\\Trading\\Proiecte Nicu\\EA MT5\\Sessivex EA\\TESTS\\test_volume.ps1",
+    "Hash": "0D7F6A24D11C86E0FD98AC721997613EF356C1FD54CB21681D1E761439F3873E"
+  },
+  {
+    "Path": "D:\\Files\\Proiecte\\Trading\\Proiecte Nicu\\EA MT5\\Sessivex EA\\TESTS\\volume_test_result.txt",
+    "Hash": "A499272C2197041E5661F32E2F1E227B052282FFCFC11315069FBD8E51118585"
+  },
+  {
+    "Path": "D:\\Files\\Proiecte\\Trading\\Proiecte Nicu\\EA MT5\\Sessivex EA\\TESTS\\MT5\\ICM_USTEC_ny_july.ini",
+    "Hash": "1190316AB711A0D43147604E0A577FF9D69CEF009C756B1DAA8C764E996ECB58"
+  },
+  {
+    "Path": "D:\\Files\\Proiecte\\Trading\\Proiecte Nicu\\EA MT5\\Sessivex EA\\TESTS\\MT5\\ICM_USTEC_ny_november.ini",
+    "Hash": "3476DA27E576CF06130875E6AA321A3283034D3F7AAD90614DE14B1E8746129F"
+  },
+  {
+    "Path": "D:\\Files\\Proiecte\\Trading\\Proiecte Nicu\\EA MT5\\Sessivex EA\\TESTS\\MT5\\ICM_USTEC_seconds17_fixed.ini",
+    "Hash": "166B7652212B494DD3CEFCC289F3A9F4EAFACAA1BF4F3EBBFF2C5FB1A10CFC79"
+  },
+  {
+    "Path": "D:\\Files\\Proiecte\\Trading\\Proiecte Nicu\\EA MT5\\Sessivex EA\\TESTS\\MT5\\ICM_USTEC_seconds17_scaled.ini",
+    "Hash": "BB5CA274051A7730C60A4088AF1AE3CA5087A5DE2D02556DE5FC62F80DFFEB69"
+  },
+  {
+    "Path": "D:\\Files\\Proiecte\\Trading\\Proiecte Nicu\\EA MT5\\Sessivex EA\\TESTS\\MT5\\ICM_USTEC_session_july.ini",
+    "Hash": "E92BC9FD06646097FEA1351E70EC9DAFEA2951D79208384E984A6AEF6572A593"
+  },
+  {
+    "Path": "D:\\Files\\Proiecte\\Trading\\Proiecte Nicu\\EA MT5\\Sessivex EA\\TESTS\\MT5\\ICM_USTEC_session_november.ini",
+    "Hash": "2A6795700A1CF04DA339854833EE73A497AC718A712BAFA7F2D5263F895E6E9F"
+  },
+  {
+    "Path": "D:\\Files\\Proiecte\\Trading\\Proiecte Nicu\\EA MT5\\Sessivex EA\\TESTS\\MT5\\ny_july.log",
+    "Hash": "899B22A61242A8E97A5C5DC5BB776E6F743E663F90712D4E4156E9E011DE42D3"
+  },
+  {
+    "Path": "D:\\Files\\Proiecte\\Trading\\Proiecte Nicu\\EA MT5\\Sessivex EA\\TESTS\\MT5\\ny_november.log",
+    "Hash": "3EC173E52DA78AAAFA28029B68125F3BF7F32E34051F0623EC7CC67699590B3C"
+  },
+  {
+    "Path": "D:\\Files\\Proiecte\\Trading\\Proiecte Nicu\\EA MT5\\Sessivex EA\\TESTS\\MT5\\Raport_secunde_moduri_volum.md",
+    "Hash": "575F035567626A319B5630661B2BF33AB20A54B8DF75936F6307B2B73C779BA2"
+  },
+  {
+    "Path": "D:\\Files\\Proiecte\\Trading\\Proiecte Nicu\\EA MT5\\Sessivex EA\\TESTS\\MT5\\Raport_validare_MT5.md",
+    "Hash": "88EB0FB152CD9B9AB1D47AEA8DB62F42D8D811C1F2A1B604DCA10AECC7040F35"
+  },
+  {
+    "Path": "D:\\Files\\Proiecte\\Trading\\Proiecte Nicu\\EA MT5\\Sessivex EA\\TESTS\\MT5\\REV20_ny_july-holding.png",
+    "Hash": "F0DF9A0D3B19DD8746954FB7C013A609864BD943CA6D3E3AD1340C01AAFECD8D"
+  },
+  {
+    "Path": "D:\\Files\\Proiecte\\Trading\\Proiecte Nicu\\EA MT5\\Sessivex EA\\TESTS\\MT5\\REV20_ny_july-hst.png",
+    "Hash": "ECDDEF3188036A810A1340444BD89D90F0F9C8C9A99309B87BF3366EB1F14829"
+  },
+  {
+    "Path": "D:\\Files\\Proiecte\\Trading\\Proiecte Nicu\\EA MT5\\Sessivex EA\\TESTS\\MT5\\REV20_ny_july-mfemae.png",
+    "Hash": "A43913D06B87604347B5C0EA87EBBADE4766EB089FF2EF09AC17FD4468DCB746"
+  },
+  {
+    "Path": "D:\\Files\\Proiecte\\Trading\\Proiecte Nicu\\EA MT5\\Sessivex EA\\TESTS\\MT5\\REV20_ny_july.htm",
+    "Hash": "1A1178C800465C2410AECA8D75F3FD77E66DC2F090EB5BFFD7320727298421C7"
+  },
+  {
+    "Path": "D:\\Files\\Proiecte\\Trading\\Proiecte Nicu\\EA MT5\\Sessivex EA\\TESTS\\MT5\\REV20_ny_july.png",
+    "Hash": "49E1B8E24B3FC1A04F05C19CDE172AEA3F3AD954514CC318BA0B201330EF4BEE"
+  },
+  {
+    "Path": "D:\\Files\\Proiecte\\Trading\\Proiecte Nicu\\EA MT5\\Sessivex EA\\TESTS\\MT5\\REV20_ny_november-holding.png",
+    "Hash": "318624C3E08F25C8920439E0507A24E026675ECA51DF844F170982A41643F149"
+  },
+  {
+    "Path": "D:\\Files\\Proiecte\\Trading\\Proiecte Nicu\\EA MT5\\Sessivex EA\\TESTS\\MT5\\REV20_ny_november-hst.png",
+    "Hash": "2A90D344EDEA9829E6DAD260DEEEB87388A6AAA2C8DC3D62A1E1F90C634912BD"
+  },
+  {
+    "Path": "D:\\Files\\Proiecte\\Trading\\Proiecte Nicu\\EA MT5\\Sessivex EA\\TESTS\\MT5\\REV20_ny_november-mfemae.png",
+    "Hash": "1F9E562E11DA7130C942CB4F159D975CDAD27281C6ABC98BB7A35801F67941B4"
+  },
+  {
+    "Path": "D:\\Files\\Proiecte\\Trading\\Proiecte Nicu\\EA MT5\\Sessivex EA\\TESTS\\MT5\\REV20_ny_november.htm",
+    "Hash": "794B51C8D80BFBAF4317E0D86DD6462C874C5BAC27E84B6D759DF63C90B05A7C"
+  },
+  {
+    "Path": "D:\\Files\\Proiecte\\Trading\\Proiecte Nicu\\EA MT5\\Sessivex EA\\TESTS\\MT5\\REV20_ny_november.png",
+    "Hash": "EA92201623935B18DEB19CAF06A7018A96BD8F09F4D8F94426466537ED841313"
+  },
+  {
+    "Path": "D:\\Files\\Proiecte\\Trading\\Proiecte Nicu\\EA MT5\\Sessivex EA\\TESTS\\MT5\\REV20_seconds17_fixed-holding.png",
+    "Hash": "4FCF6ADE6D91A576DEEED11659ACA41925873371FBA18848E1E082C83BE21665"
+  },
+  {
+    "Path": "D:\\Files\\Proiecte\\Trading\\Proiecte Nicu\\EA MT5\\Sessivex EA\\TESTS\\MT5\\REV20_seconds17_fixed-hst.png",
+    "Hash": "F7360271E337BE1B6362034F5B843EB16C31E993DC3CCD2CD94BE6AAEBE9BFA3"
+  },
+  {
+    "Path": "D:\\Files\\Proiecte\\Trading\\Proiecte Nicu\\EA MT5\\Sessivex EA\\TESTS\\MT5\\REV20_seconds17_fixed-mfemae.png",
+    "Hash": "3B09AB3634C51D1FDC68AD20AF2CCAC2EE6B17AC9A6036F3A6924D974BED61CB"
+  },
+  {
+    "Path": "D:\\Files\\Proiecte\\Trading\\Proiecte Nicu\\EA MT5\\Sessivex EA\\TESTS\\MT5\\REV20_seconds17_fixed.htm",
+    "Hash": "DA5882EFA6C15FF41F858D6BA9B59316F95AD7F0F1B3821DCE74B3C893E0718F"
+  },
+  {
+    "Path": "D:\\Files\\Proiecte\\Trading\\Proiecte Nicu\\EA MT5\\Sessivex EA\\TESTS\\MT5\\REV20_seconds17_fixed.png",
+    "Hash": "134966C5A31CAB402379BD23B761D8506D10EAFB93C4065E89DCFF331309D01E"
+  },
+  {
+    "Path": "D:\\Files\\Proiecte\\Trading\\Proiecte Nicu\\EA MT5\\Sessivex EA\\TESTS\\MT5\\REV20_seconds17_scaled-holding.png",
+    "Hash": "34571CB7043A4881C67F313C0D43501777EAA8307BABCBCEA34C2B79948BCFF6"
+  },
+  {
+    "Path": "D:\\Files\\Proiecte\\Trading\\Proiecte Nicu\\EA MT5\\Sessivex EA\\TESTS\\MT5\\REV20_seconds17_scaled-hst.png",
+    "Hash": "F2507C4F95AEF40E850DE9922BC937F47316E7A59B9D2FBD8F54219E5AD604E3"
+  },
+  {
+    "Path": "D:\\Files\\Proiecte\\Trading\\Proiecte Nicu\\EA MT5\\Sessivex EA\\TESTS\\MT5\\REV20_seconds17_scaled-mfemae.png",
+    "Hash": "75C5D651997E35E1E2D57921732FB30AFF5B0DECF824B790B1476400E4BAD51D"
+  },
+  {
+    "Path": "D:\\Files\\Proiecte\\Trading\\Proiecte Nicu\\EA MT5\\Sessivex EA\\TESTS\\MT5\\REV20_seconds17_scaled.htm",
+    "Hash": "AD15513CDF442F9B062FAB504C10022302894CF0816CB889022511AA00F824BC"
+  },
+  {
+    "Path": "D:\\Files\\Proiecte\\Trading\\Proiecte Nicu\\EA MT5\\Sessivex EA\\TESTS\\MT5\\REV20_seconds17_scaled.png",
+    "Hash": "1C88DA1666E9AF5F1F942FF0C509F5C9080ED7B1AE4224B5061B5932172F5A95"
+  },
+  {
+    "Path": "D:\\Files\\Proiecte\\Trading\\Proiecte Nicu\\EA MT5\\Sessivex EA\\TESTS\\MT5\\REV20_session_july-holding.png",
+    "Hash": "F0DF9A0D3B19DD8746954FB7C013A609864BD943CA6D3E3AD1340C01AAFECD8D"
+  },
+  {
+    "Path": "D:\\Files\\Proiecte\\Trading\\Proiecte Nicu\\EA MT5\\Sessivex EA\\TESTS\\MT5\\REV20_session_july-hst.png",
+    "Hash": "ECDDEF3188036A810A1340444BD89D90F0F9C8C9A99309B87BF3366EB1F14829"
+  },
+  {
+    "Path": "D:\\Files\\Proiecte\\Trading\\Proiecte Nicu\\EA MT5\\Sessivex EA\\TESTS\\MT5\\REV20_session_july-mfemae.png",
+    "Hash": "A43913D06B87604347B5C0EA87EBBADE4766EB089FF2EF09AC17FD4468DCB746"
+  },
+  {
+    "Path": "D:\\Files\\Proiecte\\Trading\\Proiecte Nicu\\EA MT5\\Sessivex EA\\TESTS\\MT5\\REV20_session_july.htm",
+    "Hash": "CFE1A5EE82F22A769A45720CE5CB6BF57C8C945988F2EC3E358768595C2470BA"
+  },
+  {
+    "Path": "D:\\Files\\Proiecte\\Trading\\Proiecte Nicu\\EA MT5\\Sessivex EA\\TESTS\\MT5\\REV20_session_july.png",
+    "Hash": "49E1B8E24B3FC1A04F05C19CDE172AEA3F3AD954514CC318BA0B201330EF4BEE"
+  },
+  {
+    "Path": "D:\\Files\\Proiecte\\Trading\\Proiecte Nicu\\EA MT5\\Sessivex EA\\TESTS\\MT5\\REV20_session_november-holding.png",
+    "Hash": "28EB06BEAE4749DC0DE28A5A204BBA4B35F99138DD5E145DF8052261F819C6A2"
+  },
+  {
+    "Path": "D:\\Files\\Proiecte\\Trading\\Proiecte Nicu\\EA MT5\\Sessivex EA\\TESTS\\MT5\\REV20_session_november-hst.png",
+    "Hash": "AD3B1475A9778046718AEEC8D1AF77F738154B22630EDED30EE0CA311F75CC72"
+  },
+  {
+    "Path": "D:\\Files\\Proiecte\\Trading\\Proiecte Nicu\\EA MT5\\Sessivex EA\\TESTS\\MT5\\REV20_session_november-mfemae.png",
+    "Hash": "E1B8A3A13FFF51C7C01396202EA138B6A1E62723B9471F6732DA30AB3790AFCE"
+  },
+  {
+    "Path": "D:\\Files\\Proiecte\\Trading\\Proiecte Nicu\\EA MT5\\Sessivex EA\\TESTS\\MT5\\REV20_session_november.htm",
+    "Hash": "71FA236C1F494CA3B22344E18AE49C6743BD0CFD9ECBAD129E59B1CEC15C1631"
+  },
+  {
+    "Path": "D:\\Files\\Proiecte\\Trading\\Proiecte Nicu\\EA MT5\\Sessivex EA\\TESTS\\MT5\\REV20_session_november.png",
+    "Hash": "F9977A53DA1AED28131083F5E8C8C5EC306A02E576F2F441890872107FE4A69B"
+  },
+  {
+    "Path": "D:\\Files\\Proiecte\\Trading\\Proiecte Nicu\\EA MT5\\Sessivex EA\\TESTS\\MT5\\seconds17_fixed.log",
+    "Hash": "14499E65B58FB12F8E7D5393FE5662C52818D810EA8D16E7840EB8908DE2B88E"
+  },
+  {
+    "Path": "D:\\Files\\Proiecte\\Trading\\Proiecte Nicu\\EA MT5\\Sessivex EA\\TESTS\\MT5\\seconds17_scaled.log",
+    "Hash": "F16A54510AB59949E90B3B98BF5EE904BCA6DD904C217EC662083FC2794955B6"
+  },
+  {
+    "Path": "D:\\Files\\Proiecte\\Trading\\Proiecte Nicu\\EA MT5\\Sessivex EA\\TESTS\\MT5\\session_july.log",
+    "Hash": "50ED37E9DB52A24553A76B98D91435BCC14211B3F4D5E4B781D1C4FBBC65DBDE"
+  },
+  {
+    "Path": "D:\\Files\\Proiecte\\Trading\\Proiecte Nicu\\EA MT5\\Sessivex EA\\TESTS\\MT5\\session_november.log",
+    "Hash": "3191B285D63D417B0930D2C21D8642EB9AF1F0934F57256A11C841EC09B984D3"
+  },
+  {
+    "Path": "D:\\Files\\Proiecte\\Trading\\Proiecte Nicu\\EA MT5\\Sessivex EA\\TESTS\\MT5\\USTEC_NY_Validation.set",
+    "Hash": "939114E6768C1B3ED5F97DA6A1716083CC6F4DA96D66410AFD52C9E65E798168"
+  },
+  {
+    "Path": "D:\\Files\\Proiecte\\Trading\\Proiecte Nicu\\EA MT5\\Sessivex EA\\TESTS\\MT5\\USTEC_Seconds17_Fixed.set",
+    "Hash": "5B8D5AA6378A5B7B34BEA10AB544DE6C7A78708267E76B27E2ECEC8EDCC5040D"
+  },
+  {
+    "Path": "D:\\Files\\Proiecte\\Trading\\Proiecte Nicu\\EA MT5\\Sessivex EA\\TESTS\\MT5\\USTEC_Seconds17_Scaled.set",
+    "Hash": "E91F180FE8987382730ECB2531568882195D78AD38B289FCD47D09189965A840"
+  },
+  {
+    "Path": "D:\\Files\\Proiecte\\Trading\\Proiecte Nicu\\EA MT5\\Sessivex EA\\TESTS\\MT5\\Recovery\\Raport_recuperare.md",
+    "Hash": "3520461CACE20DB44D054D49BCF6062F6A74251EBE9D8389F0AFD59A842CDDAB"
+  },
+  {
+    "Path": "D:\\Files\\Proiecte\\Trading\\Proiecte Nicu\\EA MT5\\Sessivex EA\\TESTS\\MT5\\Recovery\\Recovery_USTEC.ini",
+    "Hash": "ED6461FDC51F3E5FE4B5E08F545305D1E6BB19A5AE5E5D48A7141F64678F7398"
+  },
+  {
+    "Path": "D:\\Files\\Proiecte\\Trading\\Proiecte Nicu\\EA MT5\\Sessivex EA\\TESTS\\MT5\\Recovery\\Recovery_USTEC.set",
+    "Hash": "9AF26B10F096AB3847161885A5C4D02301DDC50DDFB0778C9EDBE1677010D2E8"
+  },
+  {
+    "Path": "D:\\Files\\Proiecte\\Trading\\Proiecte Nicu\\EA MT5\\Sessivex EA\\TESTS\\MT5\\Recovery\\recovery.log",
+    "Hash": "B83A51034122BCFD0A48A09D99E78E8D58E09F9747E914C8C1A775C789E266E6"
+  },
+  {
+    "Path": "D:\\Files\\Proiecte\\Trading\\Proiecte Nicu\\EA MT5\\Sessivex EA\\TESTS\\MT5\\Recovery\\REV20_recovery-holding.png",
+    "Hash": "C60C2D1B7E6E5A65F80007A603B08764038F0BFA32A64218D530CFC01845B742"
+  },
+  {
+    "Path": "D:\\Files\\Proiecte\\Trading\\Proiecte Nicu\\EA MT5\\Sessivex EA\\TESTS\\MT5\\Recovery\\REV20_recovery-hst.png",
+    "Hash": "2E31EE65671DD8ABFE0518C207E9ED058A847657E62FFB8720D2A9A6A4EE84BF"
+  },
+  {
+    "Path": "D:\\Files\\Proiecte\\Trading\\Proiecte Nicu\\EA MT5\\Sessivex EA\\TESTS\\MT5\\Recovery\\REV20_recovery-mfemae.png",
+    "Hash": "2320440088F1A0604C9DC3BA5B040C0B969BF2BAFEA7DE1784B25DE58566623D"
+  },
+  {
+    "Path": "D:\\Files\\Proiecte\\Trading\\Proiecte Nicu\\EA MT5\\Sessivex EA\\TESTS\\MT5\\Recovery\\REV20_recovery.htm",
+    "Hash": "C960081B5FB906D8AA830B654976F09774ACC5403843255A4D45CD33214A07F9"
+  },
+  {
+    "Path": "D:\\Files\\Proiecte\\Trading\\Proiecte Nicu\\EA MT5\\Sessivex EA\\TESTS\\MT5\\Recovery\\REV20_recovery.png",
+    "Hash": "79E2E017428DF937B8483C6B6A6C9D1C0B97ECFC5DE687F55668D5FB7EF776C7"
+  }
+]

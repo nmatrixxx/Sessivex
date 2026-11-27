@@ -1,0 +1,44 @@
+# Reversal Time EA v2.1 — Documentație tehnică
+
+## Vision — cum vede autorul strategia
+Vreau să verific dacă un instrument (inițial US100) tinde să inverseze, spre finalul sesiunii, direcția în care s-a deplasat mai devreme în aceeași zi. Robotul trebuie să fie simplu, transparent și ușor de optimizat în MT5: aleg ora intrării, metoda de stabilire a începutului mișcării, durata poziției în secunde și zilele în care tranzacționează. Dacă prețul a crescut de la reper până la intrare, vinde; dacă a scăzut, cumpără. Nu vreau indicatori, SL, TP sau calcul de risc în această etapă. Vreau să pot vedea pe grafic intrările/ieșirile și să compar rezultatele, fără să confund un backtest bun cu o strategie validată.
+
+## Semnal — UN SINGUR tip de strategie, două repere alternative
+- `ReferenceMode`: `BROKER_MIDNIGHT` (implicit) sau `NEW_YORK_OPEN` (optimizabil 0/1).
+- `BROKER_MIDNIGHT`: reperul este open-ul primei lumânări M1 disponibile la/după 00:00 din ziua serverului brokerului. Nu utiliza bara zilei precedente.
+- `NEW_YORK_OPEN`: reperul este open-ul primei lumânări M1 disponibile la/după 09:30 America/New_York, convertită corect în ora serverului pentru data respectivă. Gestionare DST SUA și offset istoric server broker: dacă nu se poate determina în mod fiabil offsetul istoric, expune `BrokerUTCOffsetWinter` și `BrokerUTCOffsetSummer` și documentează verificarea; nu presupune că offsetul curent este corect istoric. Nu lua o lumânare din altă sesiune. Dacă intrarea precedă deschiderea NY, SKIP.
+- Comparație: `Bid` curent la momentul semnalului versus open-ul barei M1 de referință. Dacă Bid > reper → SELL; Bid < reper → BUY; egal → SKIP. Lipsa istoricului ori reper prea îndepărtat din cauza pauzei de piață → SKIP cu motiv în jurnal. Folosește `_Symbol`, independent de timeframe-ul graficului.
+- Modurile LAST_1H și LAST_2H sunt ELIMINATE complet din cod, inputs, documentație și optimizare.
+
+## Inputs MT5 — ordonate în grupuri
+### 01 — Intrare și ieșire
+- `EntryHour=23` (0–23), `EntryMinute=0` (0–59), ambele în ora serverului brokerului, optimizabile.
+- `HoldSeconds=240` (>0, optimizabil): durata din momentul EXECUTĂRII intrării până la încercarea de închidere. Fără `ExitHour` sau `ExitMinute`.
+- `ReferenceMode=BROKER_MIDNIGHT` / `NEW_YORK_OPEN`, optimizabil.
+- `MaxEntryDelaySeconds=30` (fereastra permisă pentru primul tick de intrare; dacă e depășită, SKIP).
+### 02 — Volum
+- `FixedLots=0.10` (optimizabil). **Singurul mod de volum în v2.1.** Fără `LotMode`, `RiskPercent`, `BalanceScaled`, `VirtualRisk`, `ReferenceBalance`, `ReferenceLots` sau formule de compunere a lotului.
+### 03 — Identificare și afișare
+- `MagicNumber=...` unic, `TradeComment="ReversalEA"`, `EnableTrading=true`, `ApplyChartColors=true`, `ShowTradeMarkers=true`.
+### 04 — Zile de tranzacționare (ULTIMUL GRUP DE INPUTS)
+- `TradeMonday=true`, `TradeTuesday=true`, `TradeWednesday=true`, `TradeThursday=true`, `TradeFriday=true`, `TradeSaturday=false`, `TradeSunday=false`.
+- Zilele sunt stabilite după **data serverului brokerului la momentul intrării programate**. Dacă ziua este dezactivată → nu deschide; pozițiile deja deschise trebuie totuși închise după HoldSeconds, chiar dacă s-a schimbat ziua. Fiecare boolean trebuie să fie optimizabil separat în MT5.
+
+## Execuție și persistență
+- Cel mult o intrare per zi calendaristică de server / simbol / MagicNumber, inclusiv după restart; verifică istoricul deal-urilor și/sau persistență sigură. Nu deschide altă poziție cât timp cea proprie este activă.
+- Intră pe primul tick disponibil în `[ora_programată, ora_programată + MaxEntryDelaySeconds]`; nu executa retroactiv după fereastră. Verifică trading permis, spread dacă există un filtru explicit, volum min/max/step, marjă și retcode.
+- Înregistrează timestamp-ul efectiv al deal-ului de intrare; închide după `HoldSeconds` prin OnTimer + OnTick, pe prima oportunitate executabilă. La lipsa tickurilor/market closed, închiderea poate întârzia; reîncearcă controlat, jurnalizează întârzierile și recuperează timpul după restart.
+- Nu seta SL/TP. Nu închide poziții străine. Pe cont netting, dacă există poziții pe același simbol care nu aparțin EA, refuză intrarea pentru a evita amestecarea expunerilor.
+- Comentariu ordin personalizabil, jurnal clar: reper, mod, preț, semnal, lot, ore programate/efective, motiv skip, rezultat.
+
+## Aspect grafic
+- Aplică doar graficului curent, opțional: background Black; foreground White; bar up Lime; bar down Red; bull candle Black; bear candle White; line Lime; volume LimeGreen; bid LightSlateGray; ask Red; grid LightSlateGray. Marchează intrările și ieșirile vizibil. Screenshotul furnizat de utilizator este referința.
+
+## Validare și optimizare
+- Testare `Every tick based on real ticks`, inclusiv Visual Mode. Optimizează `ReferenceMode`, `EntryHour`, `EntryMinute`, `HoldSeconds`, `FixedLots` și cele 7 zile; pentru comparații de edge păstrează lotul fix identic între teste.
+- Testează ambele repere, zile activate/dezactivate, schimbări DST SUA/Europa, intrare înainte de NY open, lipsă bare, pauză bursieră, sărbători, miezul nopții, restart, respingerea ordinului, simboluri diferite, spread și comisioane.
+- Recomandat raport CSV cu reper, semnal, timp intrare/ieșire, profit net, comision, swap, MFE/MAE. Compară rezultate pe ani și out-of-sample; nu presupune că inversarea are avantaj statistic.
+- Nu afirma că s-a compilat ori că s-a verificat profitabilitatea fără dovezi.
+
+## Risc
+Fără SL/TP și fără dimensionare de risc, pierderile pot depăși mult nivelurile așteptate; închiderea după N secunde nu este garantată dacă nu există lichiditate, conexiune sau tickuri. Testează mai întâi în tester/demo.

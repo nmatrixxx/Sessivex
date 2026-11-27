@@ -1,0 +1,2 @@
+PASS: 200016 volume assertions, production function through C# syntax adapter.
+Scope: balance scaling and downward step rounding; not an MT5 order-execution test.

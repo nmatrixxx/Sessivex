@@ -1,0 +1,19 @@
+CS	0	16:13:20.448	Sessivex_Order_Check_v2_2 (USTEC,M1)	2026.11.02 22:47:00   SX22_REINIT result=0 open_positions=2
+CS	0	16:13:20.452	Sessivex_Order_Check_v2_2 (USTEC,M1)	2026.11.02 23:59:58   SX22_DEAL slot=1 entry=0 reason=DEAL_REASON_EXPERT time_msc=1793659620129 volume=0.10 price=28056.70 tp=0.00
+CS	0	16:13:20.452	Sessivex_Order_Check_v2_2 (USTEC,M1)	2026.11.02 23:59:58   SX22_DEAL slot=2 entry=0 reason=DEAL_REASON_EXPERT time_msc=1793659620129 volume=0.20 price=28056.70 tp=0.00
+CS	0	16:13:20.452	Sessivex_Order_Check_v2_2 (USTEC,M1)	2026.11.02 23:59:58   SX22_DEAL slot=3 entry=0 reason=DEAL_REASON_EXPERT time_msc=1793659625151 volume=0.30 price=28054.40 tp=28054.50
+CS	0	16:13:20.452	Sessivex_Order_Check_v2_2 (USTEC,M1)	2026.11.02 23:59:58   SX22_DEAL slot=4 entry=0 reason=DEAL_REASON_EXPERT time_msc=1793659635192 volume=0.40 price=28046.70 tp=0.00
+CS	0	16:13:20.452	Sessivex_Order_Check_v2_2 (USTEC,M1)	2026.11.02 23:59:58   SX22_DEAL slot=2 entry=1 reason=DEAL_REASON_EXPERT time_msc=1793659636129 volume=0.20 price=28045.50 tp=0.00
+CS	0	16:13:20.452	Sessivex_Order_Check_v2_2 (USTEC,M1)	2026.11.02 23:59:58   SX22_DEAL slot=3 entry=1 reason=DEAL_REASON_TP time_msc=1793659639816 volume=0.30 price=28054.50 tp=28054.50
+CS	0	16:13:20.452	Sessivex_Order_Check_v2_2 (USTEC,M1)	2026.11.02 23:59:58   SX22_DEAL slot=1 entry=1 reason=DEAL_REASON_EXPERT time_msc=1793659696060 volume=0.10 price=28055.30 tp=0.00
+CS	0	16:13:20.452	Sessivex_Order_Check_v2_2 (USTEC,M1)	2026.11.02 23:59:58   SX22_DEAL slot=5 entry=0 reason=DEAL_REASON_EXPERT time_msc=1793659710107 volume=0.50 price=28065.40 tp=0.00
+CS	0	16:13:20.452	Sessivex_Order_Check_v2_2 (USTEC,M1)	2026.11.02 23:59:58   SX22_DEAL slot=5 entry=1 reason=DEAL_REASON_EXPERT time_msc=1793659736024 volume=0.50 price=28056.30 tp=0.00
+CS	0	16:13:20.452	Sessivex_Order_Check_v2_2 (USTEC,M1)	2026.11.02 23:59:58   SX22_DEAL slot=4 entry=1 reason=DEAL_REASON_EXPERT time_msc=1793659736024 volume=0.40 price=28056.30 tp=0.00
+CS	0	16:13:20.457	Sessivex_Order_Check_v2_2 (USTEC,M1)	2026.11.02 23:59:58   SX22_TOTALS pass=1 profit=3.87000000 loss=6.93000000 expected_profit=3.87000000 expected_loss=6.93000000
+CS	0	16:13:20.457	Sessivex_Order_Check_v2_2 (USTEC,M1)	2026.11.02 23:59:58   SX22_AUDIT case=0 pass=1 peak=4 open=0
+CS	0	16:13:30.293	Sessivex_Order_Check_v2_2 (USTEC,M1)	2026.11.02 23:59:58   SX22_DEAL slot=1 entry=0 reason=DEAL_REASON_EXPERT time_msc=1793659620129 volume=0.10 price=28056.70 tp=0.00
+CS	0	16:13:30.293	Sessivex_Order_Check_v2_2 (USTEC,M1)	2026.11.02 23:59:58   SX22_DEAL slot=1 entry=1 reason=DEAL_REASON_EXPERT time_msc=1793659696000 volume=0.10 price=28054.60 tp=0.00
+CS	0	16:13:30.293	Sessivex_Order_Check_v2_2 (USTEC,M1)	2026.11.02 23:59:58   SX22_DEAL slot=5 entry=0 reason=DEAL_REASON_EXPERT time_msc=1793659710107 volume=0.50 price=28065.40 tp=0.00
+CS	0	16:13:30.293	Sessivex_Order_Check_v2_2 (USTEC,M1)	2026.11.02 23:59:58   SX22_DEAL slot=5 entry=1 reason=DEAL_REASON_EXPERT time_msc=1793659736000 volume=0.50 price=28055.00 tp=0.00
+CS	0	16:13:30.293	Sessivex_Order_Check_v2_2 (USTEC,M1)	2026.11.02 23:59:58   SX22_AUDIT case=1 pass=1 peak=1 open=0
+CS	0	16:13:39.766	Sessivex_Order_Check_v2_2 (USTEC,M1)	2026.11.02 23:59:58   SX22_AUDIT case=2 pass=1 peak=0 open=0

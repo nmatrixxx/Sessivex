@@ -1,0 +1,120 @@
+CS	0	22:03:04.158	Startup	MetaTester 5 build 6230, 25 Sep 2026
+CS	0	22:03:04.167	Startup	Windows 10 build 19045, 4 x Intel Core i5-7300HQ  @ 2.50GHz, AVX2, 0 / 7 Gb memory, 286 / 389 Gb disk, UAC, GMT+2
+CS	0	22:03:04.172	Server	MetaTester 5 started on 127.0.0.1:3000
+CS	0	22:03:04.180	Startup	cloud network mode is off
+CS	0	22:03:04.180	Startup	initialization finished
+CS	0	22:03:04.693	127.0.0.1	login (build 6230)
+CS	0	22:03:05.009	Network	44096 bytes of account info loaded
+CS	0	22:03:05.009	Network	1478 bytes of tester parameters loaded
+CS	0	22:03:05.009	Network	20164 bytes of input parameters loaded
+CS	0	22:03:05.041	Network	87074 bytes of symbols list loaded (9406 symbols)
+CS	0	22:03:05.042	Tester	expert file added: Experts\ReversalTime\Reversal_Visual_Check.ex5. 57476 bytes loaded
+CS	0	22:03:05.074	Tester	initial deposit 1000.00 USD, leverage 1:100
+CS	0	22:03:05.074	Tester	successfully initialized
+CS	0	22:03:05.074	Network	123 Kb of total initialization data received
+CS	0	22:03:05.074	Tester	Intel Core i5-7300HQ  @ 2.50GHz, 8075 MB
+CS	0	22:03:05.105	Symbols	USTEC: symbol to be synchronized
+CS	0	22:03:05.105	Symbols	USTEC: symbol synchronized, 3720 bytes of symbol info received
+CS	0	22:03:05.110	History	USTEC: history synchronization started
+CS	0	22:03:05.119	History	USTEC: load 25 bytes of history data to synchronize in 0:00:00.004
+CS	0	22:03:05.119	History	USTEC: history synchronized from 2025.01.02 to 2026.11.11
+CS	0	22:03:05.120	Ticks	USTEC: ticks synchronization started
+CS	0	22:03:05.120	Ticks	USTEC: load 32 bytes of tick data to synchronize in 0:00:00.000
+CS	0	22:03:05.120	Ticks	USTEC: history ticks synchronized from 2026.07.06 to 2026.11.10
+CS	0	22:03:05.343	History	USTEC,M1: history cache allocated for 659584 bars and contains 655469 bars from 2025.01.02 01:00 to 2026.11.06 23:59
+CS	0	22:03:05.343	History	USTEC,M1: history begins from 2025.01.02 01:00
+CS	0	22:03:05.391	Tester	USTEC,M1 (ICMarketsSC-MT5-2): generating based on real ticks
+CS	0	22:03:05.392	Tester	USTEC,M1: testing of Experts\ReversalTime\Reversal_Visual_Check.ex5 from 2026.11.09 00:00 to 2026.11.11 00:00 started with inputs:
+CS	0	22:03:05.392	Tester	  01 Entry and exit=
+CS	0	22:03:05.392	Tester	  EntryHour=22
+CS	0	22:03:05.392	Tester	  EntryMinute=49
+CS	0	22:03:05.392	Tester	  EntrySecond=17
+CS	0	22:03:05.392	Tester	  HoldSeconds=720
+CS	0	22:03:05.392	Tester	  ReferenceMode=0
+CS	0	22:03:05.392	Tester	  MaxEntryDelaySeconds=30
+CS	0	22:03:05.392	Tester	  MaxReferenceDelaySeconds=300
+CS	0	22:03:05.392	Tester	  02 Volume=
+CS	0	22:03:05.392	Tester	  VolumeMode=1
+CS	0	22:03:05.392	Tester	  FixedLots=0
+CS	0	22:03:05.392	Tester	  LotsPer1000Balance=1.0
+CS	0	22:03:05.392	Tester	  03 Display and trading=
+CS	0	22:03:05.392	Tester	  EnableTrading=true
+CS	0	22:03:05.392	Tester	  ApplyChartColors=true
+CS	0	22:03:05.392	Tester	  ShowTradeMarkers=true
+CS	0	22:03:05.392	Tester	  ApplyChartSettings=true
+CS	0	22:03:05.392	Tester	  ChartMode=0
+CS	0	22:03:05.392	Tester	  ChartAutoScroll=true
+CS	0	22:03:05.392	Tester	  ChartShift=true
+CS	0	22:03:05.392	Tester	  ShowGrid=false
+CS	0	22:03:05.392	Tester	  04 Broker historical timezone=
+CS	0	22:03:05.392	Tester	  BrokerDSTRule=1
+CS	0	22:03:05.392	Tester	  BrokerUTCOffsetWinter=2
+CS	0	22:03:05.392	Tester	  BrokerUTCOffsetSummer=3
+CS	0	22:03:05.392	Tester	  05 Execution=
+CS	0	22:03:05.392	Tester	  DeviationPoints=30
+CS	0	22:03:05.392	Tester	  CloseRetrySeconds=5
+CS	0	22:03:05.392	Tester	  06 Trading weekdays=
+CS	0	22:03:05.392	Tester	  TradeMonday=true
+CS	0	22:03:05.392	Tester	  TradeTuesday=true
+CS	0	22:03:05.392	Tester	  TradeWednesday=true
+CS	0	22:03:05.392	Tester	  TradeThursday=true
+CS	0	22:03:05.392	Tester	  TradeFriday=true
+CS	0	22:03:05.392	Tester	  TradeSaturday=false
+CS	0	22:03:05.392	Tester	  TradeSunday=false
+CS	0	22:03:05.392	Tester	  07 Trade identification=
+CS	0	22:03:05.392	Tester	  TradeComment=ReversalEA
+CS	0	22:03:05.392	Tester	  MagicNumber=231150
+CS	0	22:03:05.422	Reversal_Visual_Check (USTEC,M1)	2026.11.09 00:00:00   Reversal EA 2.0 ready symbol=USTEC entry=22:49:17 hold=720 mode=BROKER_SESSION_OPEN brokerDST=BROKER_DST_US UTCwinter=2 UTCsummer=3
+CS	0	22:03:05.422	Reversal_Visual_Check (USTEC,M1)	2026.11.09 00:00:00   No SL/TP. One submission per day, no entry retry. Exits remain active when EnableTrading=false.
+CS	0	22:03:05.422	Reversal_Visual_Check (USTEC,M1)	2026.11.09 00:00:00   VALIDATION_CHART bars=0 autoscroll=1 shift=1 grid=0
+CS	0	22:03:05.489	Ticks	USTEC : real ticks begin from 2026.07.06 00:00:00
+CS	0	22:03:05.856	Reversal_Visual_Check (USTEC,M1)	2026.11.09 22:49:17   SIGNAL symbol=USTEC mode=BROKER_SESSION_OPEN reference_time=2026.11.09 01:00:00 reference=26814.80 Bid=27994.60 side=SELL lots=1.00000000 scheduled=2026.11.09 22:49:17 quote=2026.11.09 22:49:17
+CS	0	22:03:05.856	Reversal_Visual_Check (USTEC,M1)	2026.11.09 22:49:17   VOLUME balance=1000.00 currency=USD lots_per_1000=1.00000000 step=0.10000000 lots=1.00000000
+CS	0	22:03:05.856	Reversal_Visual_Check (USTEC,M1)	2026.11.09 22:49:17   VOLUME_MODE mode=BALANCE_SCALED fixed_lots=0.00000000
+CS	0	22:03:05.856	Trade	2026.11.09 22:49:17   market sell 1 USTEC (27994.60 / 27995.50)
+CS	0	22:03:05.856	Trades	2026.11.09 22:49:17   deal #2 sell 1 USTEC at 27994.60 done (based on order #2)
+CS	0	22:03:05.856	Trade	2026.11.09 22:49:17   deal performed [#2 sell 1 USTEC at 27994.60]
+CS	0	22:03:05.856	Trade	2026.11.09 22:49:17   order performed sell 1 at 27994.60 [#2 sell 1 USTEC at 27994.60]
+CS	0	22:03:05.858	Reversal_Visual_Check (USTEC,M1)	2026.11.09 22:49:17   CTrade::OrderSend: market sell 1.00 USTEC [done at 27994.60]
+CS	0	22:03:05.858	Reversal_Visual_Check (USTEC,M1)	2026.11.09 22:49:17   ENTRY_RESULT sent=1 retcode=10009 done at 27994.60 order=2 deal=2
+CS	0	22:03:05.858	Reversal_Visual_Check (USTEC,M1)	2026.11.09 22:49:17   FILL deal=2 position=2 entry=0 time_msc=1794264557017 price=27994.60 volume=1.00000000
+CS	0	22:03:05.858	Reversal_Visual_Check (USTEC,M1)	2026.11.09 22:49:17   VALIDATION_MARKER deal=2 exists=1 time_ok=1 price_ok=1 color_ok=1 arrow_ok=1
+CS	0	22:03:05.858	Reversal_Visual_Check (USTEC,M1)	2026.11.09 22:49:17   VALIDATION_REFERENCE independent_time=2026.11.09 01:00:00 price=26814.80
+CS	0	22:03:05.864	Trade	2026.11.09 23:01:18   market buy 1 USTEC, close #2 (27896.90 / 27897.90)
+CS	0	22:03:05.864	Trades	2026.11.09 23:01:18   deal #3 buy 1 USTEC at 27897.90 done (based on order #3)
+CS	0	22:03:05.864	Trade	2026.11.09 23:01:18   deal performed [#3 buy 1 USTEC at 27897.90]
+CS	0	22:03:05.864	Trade	2026.11.09 23:01:18   order performed buy 1 at 27897.90 [#3 buy 1 USTEC at 27897.90]
+CS	0	22:03:05.866	Reversal_Visual_Check (USTEC,M1)	2026.11.09 23:01:18   CTrade::OrderSend: market buy 1.00 position #2 USTEC [done at 27897.90]
+CS	0	22:03:05.866	Reversal_Visual_Check (USTEC,M1)	2026.11.09 23:01:18   CLOSE ticket=2 first_fill=2026.11.09 22:49:17 due=2026.11.09 23:01:18 attempt=2026.11.09 23:01:18 delay_seconds=0 sent=1 retcode=10009 done at 27897.90
+CS	0	22:03:05.866	Reversal_Visual_Check (USTEC,M1)	2026.11.09 23:01:18   FILL deal=3 position=2 entry=1 time_msc=1794265278000 price=27897.90 volume=1.00000000
+CS	0	22:03:05.866	Reversal_Visual_Check (USTEC,M1)	2026.11.09 23:01:18   VALIDATION_MARKER deal=3 exists=1 time_ok=1 price_ok=1 color_ok=1 arrow_ok=1
+CS	0	22:03:05.866	Reversal_Visual_Check (USTEC,M1)	2026.11.09 23:01:18   VALIDATION_HOLD elapsed_msc=720983 required_msc=720000 pass=1
+CS	0	22:03:06.021	Reversal_Visual_Check (USTEC,M1)	2026.11.10 22:49:17   SIGNAL symbol=USTEC mode=BROKER_SESSION_OPEN reference_time=2026.11.10 01:00:00 reference=27966.90 Bid=27718.20 side=BUY lots=1.00000000 scheduled=2026.11.10 22:49:17 quote=2026.11.10 22:49:17
+CS	0	22:03:06.021	Reversal_Visual_Check (USTEC,M1)	2026.11.10 22:49:17   VOLUME balance=1096.70 currency=USD lots_per_1000=1.00000000 step=0.10000000 lots=1.00000000
+CS	0	22:03:06.021	Reversal_Visual_Check (USTEC,M1)	2026.11.10 22:49:17   VOLUME_MODE mode=BALANCE_SCALED fixed_lots=0.00000000
+CS	0	22:03:06.021	Trade	2026.11.10 22:49:17   market buy 1 USTEC (27718.20 / 27719.10)
+CS	0	22:03:06.021	Trades	2026.11.10 22:49:17   deal #4 buy 1 USTEC at 27719.10 done (based on order #4)
+CS	0	22:03:06.021	Trade	2026.11.10 22:49:17   deal performed [#4 buy 1 USTEC at 27719.10]
+CS	0	22:03:06.021	Trade	2026.11.10 22:49:17   order performed buy 1 at 27719.10 [#4 buy 1 USTEC at 27719.10]
+CS	0	22:03:06.023	Reversal_Visual_Check (USTEC,M1)	2026.11.10 22:49:17   CTrade::OrderSend: market buy 1.00 USTEC [done at 27719.10]
+CS	0	22:03:06.023	Reversal_Visual_Check (USTEC,M1)	2026.11.10 22:49:17   ENTRY_RESULT sent=1 retcode=10009 done at 27719.10 order=4 deal=4
+CS	0	22:03:06.023	Reversal_Visual_Check (USTEC,M1)	2026.11.10 22:49:17   FILL deal=4 position=4 entry=0 time_msc=1794350957243 price=27719.10 volume=1.00000000
+CS	0	22:03:06.023	Reversal_Visual_Check (USTEC,M1)	2026.11.10 22:49:17   VALIDATION_MARKER deal=4 exists=1 time_ok=1 price_ok=1 color_ok=1 arrow_ok=1
+CS	0	22:03:06.023	Reversal_Visual_Check (USTEC,M1)	2026.11.10 22:49:17   VALIDATION_REFERENCE independent_time=2026.11.10 01:00:00 price=27966.90
+CS	0	22:03:06.025	Trade	2026.11.10 23:01:18   market sell 1 USTEC, close #4 (27755.80 / 27756.80)
+CS	0	22:03:06.025	Trades	2026.11.10 23:01:18   deal #5 sell 1 USTEC at 27755.80 done (based on order #5)
+CS	0	22:03:06.025	Trade	2026.11.10 23:01:18   deal performed [#5 sell 1 USTEC at 27755.80]
+CS	0	22:03:06.025	Trade	2026.11.10 23:01:18   order performed sell 1 at 27755.80 [#5 sell 1 USTEC at 27755.80]
+CS	0	22:03:06.027	Reversal_Visual_Check (USTEC,M1)	2026.11.10 23:01:18   CTrade::OrderSend: market sell 1.00 position #4 USTEC [done at 27755.80]
+CS	0	22:03:06.027	Reversal_Visual_Check (USTEC,M1)	2026.11.10 23:01:18   CLOSE ticket=4 first_fill=2026.11.10 22:49:17 due=2026.11.10 23:01:18 attempt=2026.11.10 23:01:18 delay_seconds=0 sent=1 retcode=10009 done at 27755.80
+CS	0	22:03:06.027	Reversal_Visual_Check (USTEC,M1)	2026.11.10 23:01:18   FILL deal=5 position=4 entry=1 time_msc=1794351678000 price=27755.80 volume=1.00000000
+CS	0	22:03:06.027	Reversal_Visual_Check (USTEC,M1)	2026.11.10 23:01:18   VALIDATION_MARKER deal=5 exists=1 time_ok=1 price_ok=1 color_ok=1 arrow_ok=1
+CS	0	22:03:06.027	Reversal_Visual_Check (USTEC,M1)	2026.11.10 23:01:18   VALIDATION_HOLD elapsed_msc=720757 required_msc=720000 pass=1
+CS	0	22:03:06.032	Tester	final balance 1133.40 USD
+CS	0	22:03:06.053	Tester	USTEC,M1: 665739 ticks, 2760 bars generated. Environment synchronized in 0:00:00.102. Test passed in 0:00:00.950 (including ticks preprocessing 0:00:00.062).
+CS	0	22:03:06.053	Tester	USTEC,M1: total time from login to stop testing 0:00:01.052 (including 0:00:00.102 for history data synchronization)
+CS	0	22:03:06.053	Tester	247 Mb memory used including 37 Mb of history data, 64 Mb of tick data
+CS	0	22:03:06.053	Tester	log file "C:\Users\NicuD\AppData\Roaming\MetaQuotes\Tester\6E8DC0E46ACF2FE335AFDF4D036C8396\Agent-127.0.0.1-3000\logs\20261113.log" written
+CS	0	22:03:06.053	Tester	test Experts\ReversalTime\Reversal_Visual_Check.ex5 on USTEC,M1 thread finished
+CS	0	22:03:13.760	127.0.0.1	prepare for shutdown
+CS	0	22:03:13.760	127.0.0.1	shutdown finished

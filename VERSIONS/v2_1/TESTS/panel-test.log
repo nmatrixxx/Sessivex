@@ -1,0 +1,147 @@
+CS	0	23:38:15.720	Tester	USTEC,M1: testing of Experts\Sessivex_v2_1\Sessivex_Panel_Check_v2_1.ex5 from 2026.11.02 00:00 to 2026.11.03 00:00 started with inputs:
+CS	0	23:38:15.720	Tester	  01 Entry and exit=
+CS	0	23:38:15.720	Tester	  EntryHour=22
+CS	0	23:38:15.720	Tester	  EntryMinute=49
+CS	0	23:38:15.720	Tester	  EntrySecond=0
+CS	0	23:38:15.720	Tester	  HoldSeconds=720
+CS	0	23:38:15.720	Tester	  ReferenceMode=0
+CS	0	23:38:15.720	Tester	  MaxEntryDelaySeconds=30
+CS	0	23:38:15.720	Tester	  MaxReferenceDelaySeconds=300
+CS	0	23:38:15.720	Tester	  02 Volume=
+CS	0	23:38:15.720	Tester	  VolumeMode=1
+CS	0	23:38:15.720	Tester	  FixedLots=0.1
+CS	0	23:38:15.720	Tester	  LotsPer1000Balance=1.0
+CS	0	23:38:15.720	Tester	  03 Broker historical timezone=
+CS	0	23:38:15.720	Tester	  BrokerDSTRule=1
+CS	0	23:38:15.720	Tester	  BrokerUTCOffsetWinter=2
+CS	0	23:38:15.720	Tester	  BrokerUTCOffsetSummer=3
+CS	0	23:38:15.720	Tester	  04 Execution=
+CS	0	23:38:15.720	Tester	  DeviationPoints=30
+CS	0	23:38:15.720	Tester	  CloseRetrySeconds=5
+CS	0	23:38:15.720	Tester	  05 Trading weekdays=
+CS	0	23:38:15.720	Tester	  TradeMonday=true
+CS	0	23:38:15.720	Tester	  TradeTuesday=true
+CS	0	23:38:15.720	Tester	  TradeWednesday=true
+CS	0	23:38:15.720	Tester	  TradeThursday=true
+CS	0	23:38:15.720	Tester	  TradeFriday=true
+CS	0	23:38:15.720	Tester	  TradeSaturday=false
+CS	0	23:38:15.720	Tester	  TradeSunday=false
+CS	0	23:38:15.720	Tester	  06 Trade identification=
+CS	0	23:38:15.720	Tester	  TradeComment=Sessivex EA
+CS	0	23:38:15.720	Tester	  MagicNumber=231150
+CS	0	23:38:15.753	Sessivex_Panel_Check_v2_1 (USTEC,M1)	2026.11.02 00:00:00   Sessivex EA 2.1 ready symbol=USTEC entry=22:49:00 hold=720 mode=BROKER_SESSION_OPEN brokerDST=BROKER_DST_US UTCwinter=2 UTCsummer=3
+CS	0	23:38:15.753	Sessivex_Panel_Check_v2_1 (USTEC,M1)	2026.11.02 00:00:00   No SL/TP. One submission per day, no entry retry.
+CS	0	23:38:15.753	Sessivex_Panel_Check_v2_1 (USTEC,M1)	2026.11.02 00:00:00   PANEL_TEST PASS separate profit/loss; loss is positive magnitude
+CS	0	23:38:15.753	Sessivex_Panel_Check_v2_1 (USTEC,M1)	2026.11.02 00:00:00   PANEL_TEST PASS US100 aliases
+CS	0	23:38:15.753	Sessivex_Panel_Check_v2_1 (USTEC,M1)	2026.11.02 00:00:00   PANEL_TEST PASS index mapping and digit boundary
+CS	0	23:38:15.753	Sessivex_Panel_Check_v2_1 (USTEC,M1)	2026.11.02 00:00:00   PANEL_TEST PASS marker cleanup preserves user drawings
+CS	0	23:38:15.753	Sessivex_Panel_Check_v2_1 (USTEC,M1)	2026.11.02 00:00:00   PANEL_TEST PASS grid/history/levels off
+CS	0	23:38:15.753	Sessivex_Panel_Check_v2_1 (USTEC,M1)	2026.11.02 00:00:00   PANEL_TEST PASS compact panel buttons exist
+CS	0	23:38:15.790	Ticks	USTEC : real ticks begin from 2026.11.02 00:00:00
+CS	0	23:38:15.888	Trade	2026.11.02 01:00:15   market buy 0.2 USTEC (28506.30 / 28507.30)
+CS	0	23:38:15.888	Trades	2026.11.02 01:00:15   deal #2 buy 0.2 USTEC at 28507.30 done (based on order #2)
+CS	0	23:38:15.888	Trade	2026.11.02 01:00:15   deal performed [#2 buy 0.2 USTEC at 28507.30]
+CS	0	23:38:15.888	Trade	2026.11.02 01:00:15   order performed buy 0.2 at 28507.30 [#2 buy 0.2 USTEC at 28507.30]
+CS	0	23:38:15.890	Sessivex_Panel_Check_v2_1 (USTEC,M1)	2026.11.02 01:00:15   CTrade::OrderSend: market buy 0.20 USTEC [done at 28507.30]
+CS	0	23:38:15.890	Sessivex_Panel_Check_v2_1 (USTEC,M1)	2026.11.02 01:00:15   PANEL_TEST PASS open own fixture
+CS	0	23:38:15.890	Trade	2026.11.02 01:00:15   market sell 0.1 USTEC (28506.30 / 28507.30)
+CS	0	23:38:15.890	Trades	2026.11.02 01:00:15   deal #3 sell 0.1 USTEC at 28506.30 done (based on order #3)
+CS	0	23:38:15.890	Trade	2026.11.02 01:00:15   deal performed [#3 sell 0.1 USTEC at 28506.30]
+CS	0	23:38:15.890	Trade	2026.11.02 01:00:15   order performed sell 0.1 at 28506.30 [#3 sell 0.1 USTEC at 28506.30]
+CS	0	23:38:15.892	Sessivex_Panel_Check_v2_1 (USTEC,M1)	2026.11.02 01:00:15   CTrade::OrderSend: market sell 0.10 USTEC [done at 28506.30]
+CS	0	23:38:15.892	Sessivex_Panel_Check_v2_1 (USTEC,M1)	2026.11.02 01:00:15   PANEL_TEST PASS open other instance fixture
+CS	0	23:38:15.892	Trade	2026.11.02 01:00:15   market buy 0.1 USTEC (28506.30 / 28507.30)
+CS	0	23:38:15.892	Trades	2026.11.02 01:00:15   deal #4 buy 0.1 USTEC at 28507.30 done (based on order #4)
+CS	0	23:38:15.892	Trade	2026.11.02 01:00:15   deal performed [#4 buy 0.1 USTEC at 28507.30]
+CS	0	23:38:15.892	Trade	2026.11.02 01:00:15   order performed buy 0.1 at 28507.30 [#4 buy 0.1 USTEC at 28507.30]
+CS	0	23:38:15.894	Sessivex_Panel_Check_v2_1 (USTEC,M1)	2026.11.02 01:00:15   CTrade::OrderSend: market buy 0.10 USTEC [done at 28507.30]
+CS	0	23:38:15.894	Sessivex_Panel_Check_v2_1 (USTEC,M1)	2026.11.02 01:00:15   PANEL_TEST PASS open foreign fixture
+CS	0	23:38:15.894	Trade	2026.11.02 01:00:15   buy limit 0.1 USTEC at 27506.30 (28506.30 / 28507.30)
+CS	0	23:38:15.896	Sessivex_Panel_Check_v2_1 (USTEC,M1)	2026.11.02 01:00:15   CTrade::OrderSend: buy limit 0.10 USTEC at 27506.30 [done]
+CS	0	23:38:15.896	Sessivex_Panel_Check_v2_1 (USTEC,M1)	2026.11.02 01:00:15   PANEL_TEST PASS create pending order fixture
+CS	0	23:38:15.896	Sessivex_Panel_Check_v2_1 (USTEC,M1)	2026.11.02 01:00:15   FILL deal=2 position=2 entry=0 time_msc=1793581215005 price=28507.30 volume=0.20000000
+CS	0	23:38:15.908	Trade	2026.11.02 01:00:25   market sell 0.1 USTEC, close #2 (28512.10 / 28513.10)
+CS	0	23:38:15.908	Trades	2026.11.02 01:00:25   deal #5 sell 0.1 USTEC at 28512.10 done (based on order #6)
+CS	0	23:38:15.908	Trade	2026.11.02 01:00:25   deal performed [#5 sell 0.1 USTEC at 28512.10]
+CS	0	23:38:15.908	Trade	2026.11.02 01:00:25   order performed sell 0.1 at 28512.10 [#6 sell 0.1 USTEC at 28512.10]
+CS	0	23:38:15.910	Sessivex_Panel_Check_v2_1 (USTEC,M1)	2026.11.02 01:00:25   CTrade::OrderSend: market sell 0.10 position #2 USTEC [done at 28512.10]
+CS	0	23:38:15.910	Sessivex_Panel_Check_v2_1 (USTEC,M1)	2026.11.02 01:00:25   PANEL_TEST PASS manual partial close magic zero
+CS	0	23:38:15.910	Sessivex_Panel_Check_v2_1 (USTEC,M1)	2026.11.02 01:00:25   PANEL_TEST PASS partial and floating positions excluded
+CS	0	23:38:15.919	Trade	2026.11.02 01:00:35   market sell 0.1 USTEC, close #2 (28511.10 / 28512.10)
+CS	0	23:38:15.919	Trades	2026.11.02 01:00:35   deal #6 sell 0.1 USTEC at 28511.10 done (based on order #7)
+CS	0	23:38:15.919	Trade	2026.11.02 01:00:35   deal performed [#6 sell 0.1 USTEC at 28511.10]
+CS	0	23:38:15.919	Trade	2026.11.02 01:00:35   order performed sell 0.1 at 28511.10 [#7 sell 0.1 USTEC at 28511.10]
+CS	0	23:38:15.921	Sessivex_Panel_Check_v2_1 (USTEC,M1)	2026.11.02 01:00:35   CTrade::OrderSend: market sell 0.10 position #2 USTEC [done at 28511.10]
+CS	0	23:38:15.921	Sessivex_Panel_Check_v2_1 (USTEC,M1)	2026.11.02 01:00:35   PANEL_TEST PASS manual full close magic zero
+CS	0	23:38:15.921	Sessivex_Panel_Check_v2_1 (USTEC,M1)	2026.11.02 01:00:35   PANEL_TEST PASS manual full close includes entry/exit costs; other instance excluded
+CS	0	23:38:15.921	Sessivex_Panel_Check_v2_1 (USTEC,M1)	2026.11.02 01:00:35   PANEL_TEST PASS manual history available
+CS	0	23:38:15.921	Sessivex_Panel_Check_v2_1 (USTEC,M1)	2026.11.02 01:00:35   PANEL_TEST PASS exit really has magic zero
+CS	0	23:38:15.922	Sessivex_Panel_Check_v2_1 (USTEC,M1)	2026.11.02 01:00:35   Sessivex EA 2.1 ready symbol=USTEC entry=22:49:00 hold=720 mode=BROKER_SESSION_OPEN brokerDST=BROKER_DST_US UTCwinter=2 UTCsummer=3
+CS	0	23:38:15.922	Sessivex_Panel_Check_v2_1 (USTEC,M1)	2026.11.02 01:00:35   No SL/TP. One submission per day, no entry retry.
+CS	0	23:38:15.922	Sessivex_Panel_Check_v2_1 (USTEC,M1)	2026.11.02 01:00:35   PANEL_TEST PASS restart restores attached-since timestamp
+CS	0	23:38:15.922	Sessivex_Panel_Check_v2_1 (USTEC,M1)	2026.11.02 01:00:35   PANEL_TEST PASS restart restores totals
+CS	0	23:38:15.935	Sessivex_Panel_Check_v2_1 (USTEC,M1)	2026.11.02 01:00:45   PANEL_CLOSE group=1 queued=0 unavailable=0
+CS	0	23:38:15.935	Sessivex_Panel_Check_v2_1 (USTEC,M1)	2026.11.02 01:00:45   PANEL_TEST PASS visual tester button polling resets state
+CS	0	23:38:15.935	Sessivex_Panel_Check_v2_1 (USTEC,M1)	2026.11.02 01:00:45   PANEL_TEST PASS US30 button excludes USTEC
+CS	0	23:38:15.936	Sessivex_Panel_Check_v2_1 (USTEC,M1)	2026.11.02 01:00:45   PANEL_CLOSE group=2 queued=1 unavailable=0
+CS	0	23:38:15.936	Sessivex_Panel_Check_v2_1 (USTEC,M1)	2026.11.02 01:00:45   PANEL_TEST PASS button queues other magic while disconnected
+CS	0	23:38:15.936	Sessivex_Panel_Check_v2_1 (USTEC,M1)	2026.11.02 01:00:45   PANEL_TEST PASS foreign position untouched by button
+CS	0	23:38:15.943	Sessivex_Panel_Check_v2_1 (USTEC,M1)	2026.11.02 01:00:45   Sessivex EA 2.1 ready symbol=USTEC entry=22:49:00 hold=720 mode=BROKER_SESSION_OPEN brokerDST=BROKER_DST_US UTCwinter=2 UTCsummer=3
+CS	0	23:38:15.943	Sessivex_Panel_Check_v2_1 (USTEC,M1)	2026.11.02 01:00:45   No SL/TP. One submission per day, no entry retry.
+CS	0	23:38:15.943	Sessivex_Panel_Check_v2_1 (USTEC,M1)	2026.11.02 01:00:45   PANEL_TEST PASS queued close survives restart
+CS	0	23:38:15.944	Sessivex_Panel_Check_v2_1 (USTEC,M1)	2026.11.02 01:00:45   PANEL_TEST injected close rejection 10031
+CS	0	23:38:15.944	Sessivex_Panel_Check_v2_1 (USTEC,M1)	2026.11.02 01:00:45   PANEL_CLOSE_RESULT ticket=3 sent=0 retcode=10031 no connection
+CS	0	23:38:15.944	Sessivex_Panel_Check_v2_1 (USTEC,M1)	2026.11.02 01:00:45   PANEL_TEST PASS rejected request remains queued
+CS	0	23:38:15.945	Sessivex_Panel_Check_v2_1 (USTEC,M1)	2026.11.02 01:00:45   PANEL_TEST PASS immediate retry throttled
+CS	0	23:38:15.958	Trade	2026.11.02 01:00:55   market buy 0.1 USTEC, close #3 (28508.00 / 28509.00)
+CS	0	23:38:15.958	Trades	2026.11.02 01:00:55   deal #7 buy 0.1 USTEC at 28509.00 done (based on order #8)
+CS	0	23:38:15.958	Trade	2026.11.02 01:00:55   deal performed [#7 buy 0.1 USTEC at 28509.00]
+CS	0	23:38:15.958	Trade	2026.11.02 01:00:55   order performed buy 0.1 at 28509.00 [#8 buy 0.1 USTEC at 28509.00]
+CS	0	23:38:15.960	Sessivex_Panel_Check_v2_1 (USTEC,M1)	2026.11.02 01:00:55   CTrade::OrderSend: market buy 0.10 position #3 USTEC [done at 28509.00]
+CS	0	23:38:15.960	Sessivex_Panel_Check_v2_1 (USTEC,M1)	2026.11.02 01:00:55   PANEL_CLOSE_RESULT ticket=3 sent=1 retcode=10009 done at 28509.00
+CS	0	23:38:15.960	Sessivex_Panel_Check_v2_1 (USTEC,M1)	2026.11.02 01:00:55   PANEL_TEST PASS retry closes other instance after reconnect/rejection
+CS	0	23:38:15.960	Sessivex_Panel_Check_v2_1 (USTEC,M1)	2026.11.02 01:00:55   PANEL_TEST PASS foreign position survives retry
+CS	0	23:38:15.961	Sessivex_Panel_Check_v2_1 (USTEC,M1)	2026.11.02 01:00:55   PANEL_TEST PASS other-instance close excluded from own totals
+CS	0	23:38:15.961	Trade	2026.11.02 01:00:55   market buy 0.2 USTEC (28508.00 / 28509.00)
+CS	0	23:38:15.961	Trades	2026.11.02 01:00:55   deal #8 buy 0.2 USTEC at 28509.00 done (based on order #9)
+CS	0	23:38:15.961	Trade	2026.11.02 01:00:55   deal performed [#8 buy 0.2 USTEC at 28509.00]
+CS	0	23:38:15.961	Trade	2026.11.02 01:00:55   order performed buy 0.2 at 28509.00 [#9 buy 0.2 USTEC at 28509.00]
+CS	0	23:38:15.963	Sessivex_Panel_Check_v2_1 (USTEC,M1)	2026.11.02 01:00:55   CTrade::OrderSend: market buy 0.20 USTEC [done at 28509.00]
+CS	0	23:38:15.963	Sessivex_Panel_Check_v2_1 (USTEC,M1)	2026.11.02 01:00:55   PANEL_TEST PASS open own all-index fixture
+CS	0	23:38:15.964	Sessivex_Panel_Check_v2_1 (USTEC,M1)	2026.11.02 01:00:55   PANEL_CLOSE group=0 queued=1 unavailable=0
+CS	0	23:38:15.970	Trade	2026.11.02 01:00:55   market sell 0.1 USTEC, close #9 (28508.00 / 28509.00)
+CS	0	23:38:15.970	Trades	2026.11.02 01:00:55   deal #9 sell 0.1 USTEC at 28508.00 done (based on order #10)
+CS	0	23:38:15.970	Trade	2026.11.02 01:00:55   deal performed [#9 sell 0.1 USTEC at 28508.00]
+CS	0	23:38:15.970	Trade	2026.11.02 01:00:55   order performed sell 0.1 at 28508.00 [#10 sell 0.1 USTEC at 28508.00]
+CS	0	23:38:15.972	Sessivex_Panel_Check_v2_1 (USTEC,M1)	2026.11.02 01:00:55   CTrade::OrderSend: market sell 0.10 position #9 USTEC [done at 28508.00]
+CS	0	23:38:15.972	Sessivex_Panel_Check_v2_1 (USTEC,M1)	2026.11.02 01:00:55   PANEL_CLOSE_RESULT ticket=9 sent=1 retcode=10009 done at 28508.00
+CS	0	23:38:15.972	Sessivex_Panel_Check_v2_1 (USTEC,M1)	2026.11.02 01:00:55   PANEL_TEST PASS partially filled panel close stays queued
+CS	0	23:38:15.972	Sessivex_Panel_Check_v2_1 (USTEC,M1)	2026.11.02 01:00:55   PANEL_TEST PASS pending order remains after all-index button
+CS	0	23:38:15.972	Sessivex_Panel_Check_v2_1 (USTEC,M1)	2026.11.02 01:00:55   FILL deal=8 position=9 entry=0 time_msc=1793581255125 price=28509.00 volume=0.20000000
+CS	0	23:38:15.972	Sessivex_Panel_Check_v2_1 (USTEC,M1)	2026.11.02 01:00:55   FILL deal=9 position=9 entry=1 time_msc=1793581255125 price=28508.00 volume=0.10000000
+CS	0	23:38:16.007	Trade	2026.11.02 01:01:05   market sell 0.1 USTEC, close #9 (28517.20 / 28518.20)
+CS	0	23:38:16.007	Trades	2026.11.02 01:01:05   deal #10 sell 0.1 USTEC at 28517.20 done (based on order #11)
+CS	0	23:38:16.007	Trade	2026.11.02 01:01:05   deal performed [#10 sell 0.1 USTEC at 28517.20]
+CS	0	23:38:16.007	Trade	2026.11.02 01:01:05   order performed sell 0.1 at 28517.20 [#11 sell 0.1 USTEC at 28517.20]
+CS	0	23:38:16.009	Sessivex_Panel_Check_v2_1 (USTEC,M1)	2026.11.02 01:01:05   CTrade::OrderSend: market sell 0.10 position #9 USTEC [done at 28517.20]
+CS	0	23:38:16.009	Sessivex_Panel_Check_v2_1 (USTEC,M1)	2026.11.02 01:01:05   PANEL_CLOSE_RESULT ticket=9 sent=1 retcode=10009 done at 28517.20
+CS	0	23:38:16.009	Sessivex_Panel_Check_v2_1 (USTEC,M1)	2026.11.02 01:01:05   PANEL_TEST PASS all-index retry completes own family only
+CS	0	23:38:16.009	Sessivex_Panel_Check_v2_1 (USTEC,M1)	2026.11.02 01:01:05   FILL deal=10 position=9 entry=1 time_msc=1793581265185 price=28517.20 volume=0.10000000
+CS	0	23:38:16.019	Sessivex_Panel_Check_v2_1 (USTEC,M1)	2026.11.02 01:01:15   PANEL_TEST PASS button close updates own totals
+CS	0	23:38:16.019	Trade	2026.11.02 01:01:15   market sell 0.1 USTEC, close #4 (28498.10 / 28499.10)
+CS	0	23:38:16.020	Trades	2026.11.02 01:01:15   deal #11 sell 0.1 USTEC at 28498.10 done (based on order #12)
+CS	0	23:38:16.020	Trade	2026.11.02 01:01:15   deal performed [#11 sell 0.1 USTEC at 28498.10]
+CS	0	23:38:16.020	Trade	2026.11.02 01:01:15   order performed sell 0.1 at 28498.10 [#12 sell 0.1 USTEC at 28498.10]
+CS	0	23:38:16.022	Sessivex_Panel_Check_v2_1 (USTEC,M1)	2026.11.02 01:01:15   CTrade::OrderSend: market sell 0.10 position #4 USTEC [done at 28498.10]
+CS	0	23:38:16.022	Trade	2026.11.02 01:01:15   order canceled [#5 buy limit 0.1 USTEC at 27506.30]
+CS	0	23:38:16.024	Sessivex_Panel_Check_v2_1 (USTEC,M1)	2026.11.02 01:01:15   CTrade::OrderSend: cancel #5 [done]
+CS	0	23:38:16.024	Sessivex_Panel_Check_v2_1 (USTEC,M1)	2026.11.02 01:01:15   PANEL_TEST PASS pending fixture preserved until explicit cleanup
+CS	0	23:38:16.038	Sessivex_Panel_Check_v2_1 (USTEC,M1)	2026.11.02 01:01:25   PANEL_TEST FINAL passed=34 test_failed=0 positions=0
+CS	3	23:38:16.038	Tester	TesterStop() called on 4% of testing interval
+CS	0	23:38:16.038	Tester	final balance 10000.39 USD
+CS	0	23:38:16.038	Tester	OnTester result 1
+CS	0	23:38:16.056	Tester	USTEC,M1: 291 ticks, 2 bars generated. Environment synchronized in 0:00:00.070. Test passed in 0:00:00.518 (including ticks preprocessing 0:00:00.032).
+CS	0	23:38:16.056	Tester	USTEC,M1: total time from login to stop testing 0:00:00.588 (including 0:00:00.070 for history data synchronization)
+CS	0	23:38:16.064	Tester	222 Mb memory used including 37 Mb of history data, 64 Mb of tick data
+CS	0	23:38:16.064	Tester	log file "C:\Users\NicuD\.codex\visualizations\2026\11\13\01a1d5d6-28ef-7920-8719-7b29fc40d378\sessivex-test-terminal\Tester\Agent-127.0.0.1-3002\logs\20261117.log" written
+CS	0	23:38:16.064	Tester	test Experts\Sessivex_v2_1\Sessivex_Panel_Check_v2_1.ex5 on USTEC,M1 thread finished

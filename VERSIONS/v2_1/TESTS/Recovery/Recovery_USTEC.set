@@ -1,0 +1,29 @@
+; Sessivex EA 2.0 - USTEC ICM
+; Converted from the actual values of H22MIN49HOLD2MIN.set (22:49 -> 23:01).
+; Duration is 720 seconds from the first actual fill, not a fixed 23:01 exit.
+; Balance scaling: 1 lot per 1000 account currency units, rounded down to volume step.
+EntryHour=22||0||1||23||N
+EntryMinute=49||0||1||59||N
+EntrySecond=0||0||1||59||N
+HoldSeconds=720||60||60||3600||N
+ReferenceMode=0||0||1||1||N
+MaxEntryDelaySeconds=900||0||1||900||N
+MaxReferenceDelaySeconds=300||0||60||600||N
+VolumeMode=0||0||1||1||N
+FixedLots=0.10||0.10||0.10||1.0||N
+LotsPer1000Balance=1.0||0.1||0.1||2.0||N
+BrokerDSTRule=1||0||1||2||N
+BrokerUTCOffsetWinter=2||2||1||2||N
+BrokerUTCOffsetSummer=3||3||1||3||N
+DeviationPoints=30||0||1||100||N
+CloseRetrySeconds=5||1||1||30||N
+TradeMonday=true||false||0||true||N
+TradeTuesday=true||false||0||true||N
+TradeWednesday=true||false||0||true||N
+TradeThursday=true||false||0||true||N
+TradeFriday=true||false||0||true||N
+TradeSaturday=false||false||0||true||N
+TradeSunday=false||false||0||true||N
+TradeComment=Sessivex EA
+MagicNumber=231150||231150||1||231150||N
+

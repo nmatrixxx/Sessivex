@@ -1,0 +1,2 @@
+period=PERIOD_M1 pass=1 history=1 levels=1 legacy_absent=1 user_preserved=1
+period=PERIOD_M5 pass=1 history=1 levels=1 legacy_absent=1 user_preserved=1

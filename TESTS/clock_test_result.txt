@@ -1,0 +1,2 @@
+PASS: 42377 clock assertions against Windows timezone data (2007-2035).
+Scope: production MQH arithmetic through syntax adapter; not an MT5 runtime or order-execution test.
